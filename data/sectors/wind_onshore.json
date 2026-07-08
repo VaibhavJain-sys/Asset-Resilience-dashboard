@@ -1,0 +1,91 @@
+{
+  "id": "wind_onshore",
+  "name": "Wind \u2014 Onshore",
+  "metricLabels": {
+    "plants": "plants",
+    "capacity": "MW"
+  },
+  "lifecycle": {
+    "buckets": [
+      {
+        "id": "upcoming",
+        "label": "Upcoming",
+        "color": "#CC0000"
+      },
+      {
+        "id": "new",
+        "label": "New (<10 yrs)",
+        "color": "#2E2E38",
+        "threshold": "<10 yrs"
+      },
+      {
+        "id": "ageing",
+        "label": "Ageing (>10 yrs)",
+        "color": "#6B7280",
+        "threshold": ">10 yrs"
+      }
+    ],
+    "thresholdYears": 10,
+    "refurbCycleYears": 10,
+    "usefulLifeYears": 25
+  },
+  "regions": {
+    "APAC": {
+      "plants": {
+        "upcoming": 4957,
+        "new": 3863,
+        "ageing": 3065
+      },
+      "capacity": {
+        "upcoming": 1051496,
+        "new": 375092,
+        "ageing": 169530
+      }
+    },
+    "EMEA": {
+      "plants": {
+        "upcoming": 2993,
+        "new": 2482,
+        "ageing": 4310
+      },
+      "capacity": {
+        "upcoming": 257075,
+        "new": 89993,
+        "ageing": 105788
+      }
+    },
+    "Americas": {
+      "plants": {
+        "upcoming": 1014,
+        "new": 1448,
+        "ageing": 1355
+      },
+      "capacity": {
+        "upcoming": 145866,
+        "new": 136641,
+        "ageing": 96887
+      }
+    }
+  },
+  "totals": {
+    "plants": 25487,
+    "capacity": 2428370
+  },
+  "deepDive": {
+    "averageAge": 10.5
+  },
+  "_audit": {
+    "computed_plants": 25487,
+    "excel_total_plants": 25487,
+    "plant_diff": 0,
+    "computed_capacity": 2428370,
+    "excel_total_capacity": 2428370,
+    "capacity_diff_pct": 0.0,
+    "status": "PASS",
+    "diagnostics": {
+      "excluded_rows": 5381,
+      "orphan_countries": [],
+      "blank_age_operating_rows": 0
+    }
+  }
+}

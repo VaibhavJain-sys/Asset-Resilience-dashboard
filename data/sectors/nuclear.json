@@ -1,0 +1,91 @@
+{
+  "id": "nuclear",
+  "name": "Nuclear",
+  "metricLabels": {
+    "plants": "plants",
+    "capacity": "MW"
+  },
+  "lifecycle": {
+    "buckets": [
+      {
+        "id": "upcoming",
+        "label": "Upcoming",
+        "color": "#CC0000"
+      },
+      {
+        "id": "new",
+        "label": "New (<30 yrs)",
+        "color": "#2E2E38",
+        "threshold": "<30 yrs"
+      },
+      {
+        "id": "ageing",
+        "label": "Ageing (>30 yrs)",
+        "color": "#6B7280",
+        "threshold": ">30 yrs"
+      }
+    ],
+    "thresholdYears": 30,
+    "refurbCycleYears": 30,
+    "usefulLifeYears": 50
+  },
+  "regions": {
+    "APAC": {
+      "plants": {
+        "upcoming": 208,
+        "new": 101,
+        "ageing": 31
+      },
+      "capacity": {
+        "upcoming": 218186,
+        "new": 96663,
+        "ageing": 23450
+      }
+    },
+    "EMEA": {
+      "plants": {
+        "upcoming": 187,
+        "new": 29,
+        "ageing": 140
+      },
+      "capacity": {
+        "upcoming": 124891,
+        "new": 30103,
+        "ageing": 128660
+      }
+    },
+    "Americas": {
+      "plants": {
+        "upcoming": 111,
+        "new": 5,
+        "ageing": 115
+      },
+      "capacity": {
+        "upcoming": 20580,
+        "new": 5813,
+        "ageing": 116652
+      }
+    }
+  },
+  "totals": {
+    "plants": 927,
+    "capacity": 764998
+  },
+  "deepDive": {
+    "averageAge": 33.1
+  },
+  "_audit": {
+    "computed_plants": 927,
+    "excel_total_plants": 927,
+    "plant_diff": 0,
+    "computed_capacity": 764998,
+    "excel_total_capacity": 764998,
+    "capacity_diff_pct": 0.0,
+    "status": "PASS",
+    "diagnostics": {
+      "excluded_rows": 822,
+      "orphan_countries": [],
+      "blank_age_operating_rows": 0
+    }
+  }
+}

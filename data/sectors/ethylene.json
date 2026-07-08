@@ -1,0 +1,91 @@
+{
+  "id": "ethylene",
+  "name": "Ethylene",
+  "metricLabels": {
+    "plants": "plants",
+    "capacity": "Kt/yr"
+  },
+  "lifecycle": {
+    "buckets": [
+      {
+        "id": "upcoming",
+        "label": "Upcoming",
+        "color": "#CC0000"
+      },
+      {
+        "id": "new",
+        "label": "New (<25 yrs)",
+        "color": "#2E2E38",
+        "threshold": "<25 yrs"
+      },
+      {
+        "id": "ageing",
+        "label": "Ageing (>25 yrs)",
+        "color": "#6B7280",
+        "threshold": ">25 yrs"
+      }
+    ],
+    "thresholdYears": 25,
+    "refurbCycleYears": 25,
+    "usefulLifeYears": 50
+  },
+  "regions": {
+    "APAC": {
+      "plants": {
+        "upcoming": 36,
+        "new": 98,
+        "ageing": 53
+      },
+      "capacity": {
+        "upcoming": 44740,
+        "new": 93419,
+        "ageing": 43005
+      }
+    },
+    "EMEA": {
+      "plants": {
+        "upcoming": 5,
+        "new": 35,
+        "ageing": 38
+      },
+      "capacity": {
+        "upcoming": 6300,
+        "new": 17524,
+        "ageing": 17114
+      }
+    },
+    "Americas": {
+      "plants": {
+        "upcoming": 4,
+        "new": 31,
+        "ageing": 37
+      },
+      "capacity": {
+        "upcoming": 5980,
+        "new": 33039,
+        "ageing": 27446
+      }
+    }
+  },
+  "totals": {
+    "plants": 337,
+    "capacity": 288567
+  },
+  "deepDive": {
+    "averageAge": 26.5
+  },
+  "_audit": {
+    "computed_plants": 337,
+    "excel_total_plants": 337,
+    "plant_diff": 0,
+    "computed_capacity": 288567,
+    "excel_total_capacity": 288567,
+    "capacity_diff_pct": 0.0,
+    "status": "PASS",
+    "diagnostics": {
+      "excluded_rows": 5,
+      "orphan_countries": [],
+      "blank_age_operating_rows": 0
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "data_centers",
+  "name": "Data Centers",
+  "metricLabels": {
+    "plants": "plants",
+    "capacity": "kW"
+  },
+  "lifecycle": {
+    "buckets": [
+      {
+        "id": "upcoming",
+        "label": "Upcoming",
+        "color": "#CC0000"
+      },
+      {
+        "id": "new",
+        "label": "New (<12 yrs)",
+        "color": "#2E2E38",
+        "threshold": "<12 yrs"
+      },
+      {
+        "id": "ageing",
+        "label": "Ageing (>12 yrs)",
+        "color": "#6B7280",
+        "threshold": ">12 yrs"
+      }
+    ],
+    "thresholdYears": 12,
+    "refurbCycleYears": 12,
+    "usefulLifeYears": 20
+  },
+  "regions": {
+    "APAC": {
+      "plants": {
+        "upcoming": 125,
+        "new": 786,
+        "ageing": 154
+      },
+      "capacity": {
+        "upcoming": 6976450,
+        "new": 18939450,
+        "ageing": 1752505
+      }
+    },
+    "EMEA": {
+      "plants": {
+        "upcoming": 220,
+        "new": 622,
+        "ageing": 165
+      },
+      "capacity": {
+        "upcoming": 11929450,
+        "new": 14443860,
+        "ageing": 1544160
+      }
+    },
+    "Americas": {
+      "plants": {
+        "upcoming": 239,
+        "new": 881,
+        "ageing": 365
+      },
+      "capacity": {
+        "upcoming": 23717500,
+        "new": 38289879,
+        "ageing": 5041414
+      }
+    }
+  },
+  "totals": {
+    "plants": 3557,
+    "capacity": 122634668
+  },
+  "deepDive": {
+    "averageAge": 8.1
+  },
+  "_audit": {
+    "computed_plants": 3557,
+    "excel_total_plants": 3557,
+    "plant_diff": 0,
+    "computed_capacity": 122634668,
+    "excel_total_capacity": 122634668,
+    "capacity_diff_pct": 0.0,
+    "status": "PASS",
+    "diagnostics": {
+      "excluded_rows": 1586,
+      "orphan_countries": [],
+      "blank_age_operating_rows": 0
+    }
+  }
+}

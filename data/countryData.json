@@ -1,0 +1,7012 @@
+{
+  "Solar": {
+    "unit": "MW",
+    "total_plants": 70365,
+    "total_capacity": 1189557.1,
+    "n_countries": 193,
+    "countries": [
+      {
+        "name": "China",
+        "iso3": "CHN",
+        "plants": 11211,
+        "capacity": 576703.3
+      },
+      {
+        "name": "Japan",
+        "iso3": "JPN",
+        "plants": 10102,
+        "capacity": 32452.7
+      },
+      {
+        "name": "Germany",
+        "iso3": "DEU",
+        "plants": 7809,
+        "capacity": 37652.5
+      },
+      {
+        "name": "United States",
+        "iso3": "USA",
+        "plants": 7102,
+        "capacity": 152364.7
+      },
+      {
+        "name": "Brazil",
+        "iso3": "BRA",
+        "plants": 3904,
+        "capacity": 22631.4
+      },
+      {
+        "name": "India",
+        "iso3": "IND",
+        "plants": 3570,
+        "capacity": 92753.8
+      },
+      {
+        "name": "South Korea",
+        "iso3": "KOR",
+        "plants": 3049,
+        "capacity": 11209.3
+      },
+      {
+        "name": "Greece",
+        "iso3": "GRC",
+        "plants": 2915,
+        "capacity": 4125.9
+      },
+      {
+        "name": "Spain",
+        "iso3": "ESP",
+        "plants": 2523,
+        "capacity": 32656.2
+      },
+      {
+        "name": "Türkiye",
+        "iso3": "TUR",
+        "plants": 2484,
+        "capacity": 14417.7
+      },
+      {
+        "name": "France",
+        "iso3": "FRA",
+        "plants": 2105,
+        "capacity": 12482.4
+      },
+      {
+        "name": "United Kingdom",
+        "iso3": "GBR",
+        "plants": 1289,
+        "capacity": 10855.0
+      },
+      {
+        "name": "Vietnam",
+        "iso3": "VNM",
+        "plants": 1184,
+        "capacity": 16114.1
+      },
+      {
+        "name": "Hungary",
+        "iso3": "HUN",
+        "plants": 794,
+        "capacity": 4032.6
+      },
+      {
+        "name": "Netherlands",
+        "iso3": "NLD",
+        "plants": 745,
+        "capacity": 6812.0
+      },
+      {
+        "name": "Czech Republic",
+        "iso3": "CZE",
+        "plants": 733,
+        "capacity": 2813.8
+      },
+      {
+        "name": "Chile",
+        "iso3": "CHL",
+        "plants": 705,
+        "capacity": 12900.8
+      },
+      {
+        "name": "Thailand",
+        "iso3": "THA",
+        "plants": 607,
+        "capacity": 4665.3
+      },
+      {
+        "name": "Romania",
+        "iso3": "ROU",
+        "plants": 475,
+        "capacity": 3613.0
+      },
+      {
+        "name": "Bulgaria",
+        "iso3": "BGR",
+        "plants": 442,
+        "capacity": 3529.0
+      },
+      {
+        "name": "Taiwan",
+        "iso3": "TWN",
+        "plants": 417,
+        "capacity": 5075.7
+      },
+      {
+        "name": "Israel",
+        "iso3": "ISR",
+        "plants": 264,
+        "capacity": 2742.0
+      },
+      {
+        "name": "South Africa",
+        "iso3": "ZAF",
+        "plants": 251,
+        "capacity": 5383.9
+      },
+      {
+        "name": "Slovakia",
+        "iso3": "SVK",
+        "plants": 234,
+        "capacity": 865.4
+      },
+      {
+        "name": "Australia",
+        "iso3": "AUS",
+        "plants": 232,
+        "capacity": 12822.8
+      },
+      {
+        "name": "Denmark",
+        "iso3": "DNK",
+        "plants": 228,
+        "capacity": 3327.4
+      },
+      {
+        "name": "Canada",
+        "iso3": "CAN",
+        "plants": 227,
+        "capacity": 4036.5
+      },
+      {
+        "name": "Belgium",
+        "iso3": "BEL",
+        "plants": 220,
+        "capacity": 905.1
+      },
+      {
+        "name": "Austria",
+        "iso3": "AUT",
+        "plants": 214,
+        "capacity": 858.4
+      },
+      {
+        "name": "Jordan",
+        "iso3": "JOR",
+        "plants": 194,
+        "capacity": 1738.1
+      },
+      {
+        "name": "Estonia",
+        "iso3": "EST",
+        "plants": 190,
+        "capacity": 1045.6
+      },
+      {
+        "name": "Portugal",
+        "iso3": "PRT",
+        "plants": 164,
+        "capacity": 3502.9
+      },
+      {
+        "name": "Malaysia",
+        "iso3": "MYS",
+        "plants": 156,
+        "capacity": 2653.7
+      },
+      {
+        "name": "Pakistan",
+        "iso3": "PAK",
+        "plants": 156,
+        "capacity": 1374.6
+      },
+      {
+        "name": "Lithuania",
+        "iso3": "LTU",
+        "plants": 136,
+        "capacity": 871.6
+      },
+      {
+        "name": "Mexico",
+        "iso3": "MEX",
+        "plants": 125,
+        "capacity": 12780.0
+      },
+      {
+        "name": "Iran",
+        "iso3": "IRN",
+        "plants": 109,
+        "capacity": 812.7
+      },
+      {
+        "name": "Russia",
+        "iso3": "RUS",
+        "plants": 107,
+        "capacity": 2164.6
+      },
+      {
+        "name": "Cyprus",
+        "iso3": "CYP",
+        "plants": 105,
+        "capacity": 395.9
+      },
+      {
+        "name": "Sweden",
+        "iso3": "SWE",
+        "plants": 100,
+        "capacity": 663.1
+      },
+      {
+        "name": "Ukraine",
+        "iso3": "UKR",
+        "plants": 95,
+        "capacity": 2898.8
+      },
+      {
+        "name": "Cuba",
+        "iso3": "CUB",
+        "plants": 91,
+        "capacity": 864.4
+      },
+      {
+        "name": "North Macedonia",
+        "iso3": "MKD",
+        "plants": 91,
+        "capacity": 440.2
+      },
+      {
+        "name": "Egypt",
+        "iso3": "EGY",
+        "plants": 90,
+        "capacity": 3529.4
+      },
+      {
+        "name": "Singapore",
+        "iso3": "SGP",
+        "plants": 87,
+        "capacity": 257.2
+      },
+      {
+        "name": "Colombia",
+        "iso3": "COL",
+        "plants": 85,
+        "capacity": 2518.6
+      },
+      {
+        "name": "Latvia",
+        "iso3": "LVA",
+        "plants": 85,
+        "capacity": 585.3
+      },
+      {
+        "name": "Italy",
+        "iso3": "ITA",
+        "plants": 78,
+        "capacity": 1803.6
+      },
+      {
+        "name": "Indonesia",
+        "iso3": "IDN",
+        "plants": 76,
+        "capacity": 958.7
+      },
+      {
+        "name": "Bosnia and Herzegovina",
+        "iso3": "BIH",
+        "plants": 75,
+        "capacity": 539.5
+      },
+      {
+        "name": "El Salvador",
+        "iso3": "SLV",
+        "plants": 75,
+        "capacity": 729.7
+      },
+      {
+        "name": "Philippines",
+        "iso3": "PHL",
+        "plants": 73,
+        "capacity": 3448.7
+      },
+      {
+        "name": "Panama",
+        "iso3": "PAN",
+        "plants": 70,
+        "capacity": 819.8
+      },
+      {
+        "name": "Argentina",
+        "iso3": "ARG",
+        "plants": 69,
+        "capacity": 2922.1
+      },
+      {
+        "name": "Croatia",
+        "iso3": "HRV",
+        "plants": 68,
+        "capacity": 271.6
+      },
+      {
+        "name": "Saudi Arabia",
+        "iso3": "SAU",
+        "plants": 63,
+        "capacity": 11557.5
+      },
+      {
+        "name": "United Arab Emirates",
+        "iso3": "ARE",
+        "plants": 59,
+        "capacity": 7339.3
+      },
+      {
+        "name": "Switzerland",
+        "iso3": "CHE",
+        "plants": 53,
+        "capacity": 96.7
+      },
+      {
+        "name": "Moldova",
+        "iso3": "MDA",
+        "plants": 47,
+        "capacity": 165.7
+      },
+      {
+        "name": "Kazakhstan",
+        "iso3": "KAZ",
+        "plants": 43,
+        "capacity": 1294.3
+      },
+      {
+        "name": "Honduras",
+        "iso3": "HND",
+        "plants": 41,
+        "capacity": 686.4
+      },
+      {
+        "name": "Slovenia",
+        "iso3": "SVN",
+        "plants": 39,
+        "capacity": 93.6
+      },
+      {
+        "name": "Serbia",
+        "iso3": "SRB",
+        "plants": 38,
+        "capacity": 199.2
+      },
+      {
+        "name": "Uzbekistan",
+        "iso3": "UZB",
+        "plants": 38,
+        "capacity": 2523.7
+      },
+      {
+        "name": "Algeria",
+        "iso3": "DZA",
+        "plants": 37,
+        "capacity": 450.6
+      },
+      {
+        "name": "Namibia",
+        "iso3": "NAM",
+        "plants": 37,
+        "capacity": 314.0
+      },
+      {
+        "name": "Poland",
+        "iso3": "POL",
+        "plants": 35,
+        "capacity": 1987.6
+      },
+      {
+        "name": "Syria",
+        "iso3": "SYR",
+        "plants": 35,
+        "capacity": 185.6
+      },
+      {
+        "name": "Bangladesh",
+        "iso3": "BGD",
+        "plants": 32,
+        "capacity": 1118.5
+      },
+      {
+        "name": "Réunion",
+        "iso3": "REU",
+        "plants": 32,
+        "capacity": 125.2
+      },
+      {
+        "name": "Morocco",
+        "iso3": "MAR",
+        "plants": 30,
+        "capacity": 999.2
+      },
+      {
+        "name": "Cambodia",
+        "iso3": "KHM",
+        "plants": 28,
+        "capacity": 516.0
+      },
+      {
+        "name": "Finland",
+        "iso3": "FIN",
+        "plants": 28,
+        "capacity": 219.4
+      },
+      {
+        "name": "Nigeria",
+        "iso3": "NGA",
+        "plants": 27,
+        "capacity": 154.7
+      },
+      {
+        "name": "New Caledonia",
+        "iso3": "NCL",
+        "plants": 25,
+        "capacity": 110.0
+      },
+      {
+        "name": "Belarus",
+        "iso3": "BLR",
+        "plants": 24,
+        "capacity": 276.8
+      },
+      {
+        "name": "Dominican Republic",
+        "iso3": "DOM",
+        "plants": 24,
+        "capacity": 1125.9
+      },
+      {
+        "name": "Ireland",
+        "iso3": "IRL",
+        "plants": 24,
+        "capacity": 860.0
+      },
+      {
+        "name": "Myanmar",
+        "iso3": "MMR",
+        "plants": 24,
+        "capacity": 313.5
+      },
+      {
+        "name": "Albania",
+        "iso3": "ALB",
+        "plants": 22,
+        "capacity": 354.2
+      },
+      {
+        "name": "Kenya",
+        "iso3": "KEN",
+        "plants": 20,
+        "capacity": 263.2
+      },
+      {
+        "name": "Puerto Rico",
+        "iso3": "PRI",
+        "plants": 20,
+        "capacity": 184.1
+      },
+      {
+        "name": "Angola",
+        "iso3": "AGO",
+        "plants": 19,
+        "capacity": 558.3
+      },
+      {
+        "name": "Guatemala",
+        "iso3": "GTM",
+        "plants": 19,
+        "capacity": 363.8
+      },
+      {
+        "name": "Oman",
+        "iso3": "OMN",
+        "plants": 19,
+        "capacity": 2324.2
+      },
+      {
+        "name": "Yemen",
+        "iso3": "YEM",
+        "plants": 18,
+        "capacity": 250.1
+      },
+      {
+        "name": "Ghana",
+        "iso3": "GHA",
+        "plants": 17,
+        "capacity": 326.2
+      },
+      {
+        "name": "Mauritania",
+        "iso3": "MRT",
+        "plants": 17,
+        "capacity": 129.9
+      },
+      {
+        "name": "Peru",
+        "iso3": "PER",
+        "plants": 17,
+        "capacity": 1139.9
+      },
+      {
+        "name": "Zimbabwe",
+        "iso3": "ZWE",
+        "plants": 17,
+        "capacity": 86.4
+      },
+      {
+        "name": "Somalia",
+        "iso3": "SOM",
+        "plants": 16,
+        "capacity": 63.6
+      },
+      {
+        "name": "New Zealand",
+        "iso3": "NZL",
+        "plants": 15,
+        "capacity": 300.3
+      },
+      {
+        "name": "Senegal",
+        "iso3": "SEN",
+        "plants": 15,
+        "capacity": 284.9
+      },
+      {
+        "name": "Azerbaijan",
+        "iso3": "AZE",
+        "plants": 14,
+        "capacity": 304.1
+      },
+      {
+        "name": "Guadeloupe",
+        "iso3": "GLP",
+        "plants": 14,
+        "capacity": 36.6
+      },
+      {
+        "name": "Laos",
+        "iso3": "LAO",
+        "plants": 14,
+        "capacity": 1126.7
+      },
+      {
+        "name": "Madagascar",
+        "iso3": "MDG",
+        "plants": 14,
+        "capacity": 91.8
+      },
+      {
+        "name": "Mongolia",
+        "iso3": "MNG",
+        "plants": 14,
+        "capacity": 188.8
+      },
+      {
+        "name": "Nicaragua",
+        "iso3": "NIC",
+        "plants": 14,
+        "capacity": 56.5
+      },
+      {
+        "name": "Uruguay",
+        "iso3": "URY",
+        "plants": 14,
+        "capacity": 291.3
+      },
+      {
+        "name": "Afghanistan",
+        "iso3": "AFG",
+        "plants": 10,
+        "capacity": 85.2
+      },
+      {
+        "name": "Burkina Faso",
+        "iso3": "BFA",
+        "plants": 10,
+        "capacity": 218.9
+      },
+      {
+        "name": "Ecuador",
+        "iso3": "ECU",
+        "plants": 10,
+        "capacity": 17.1
+      },
+      {
+        "name": "French Guiana",
+        "iso3": "GUF",
+        "plants": 10,
+        "capacity": 41.7
+      },
+      {
+        "name": "Norway",
+        "iso3": "NOR",
+        "plants": 10,
+        "capacity": 35.8
+      },
+      {
+        "name": "Uganda",
+        "iso3": "UGA",
+        "plants": 10,
+        "capacity": 121.1
+      },
+      {
+        "name": "Barbados",
+        "iso3": "BRB",
+        "plants": 9,
+        "capacity": 24.6
+      },
+      {
+        "name": "Djibouti",
+        "iso3": "DJI",
+        "plants": 9,
+        "capacity": 165.1
+      },
+      {
+        "name": "Martinique",
+        "iso3": "MTQ",
+        "plants": 9,
+        "capacity": 25.2
+      },
+      {
+        "name": "Qatar",
+        "iso3": "QAT",
+        "plants": 9,
+        "capacity": 1692.0
+      },
+      {
+        "name": "Zambia",
+        "iso3": "ZMB",
+        "plants": 9,
+        "capacity": 317.9
+      },
+      {
+        "name": "Botswana",
+        "iso3": "BWA",
+        "plants": 8,
+        "capacity": 134.4
+      },
+      {
+        "name": "Chad",
+        "iso3": "TCD",
+        "plants": 8,
+        "capacity": 120.2
+      },
+      {
+        "name": "Comoros",
+        "iso3": "COM",
+        "plants": 8,
+        "capacity": 25.2
+      },
+      {
+        "name": "Iraq",
+        "iso3": "IRQ",
+        "plants": 8,
+        "capacity": 788.0
+      },
+      {
+        "name": "Mali",
+        "iso3": "MLI",
+        "plants": 8,
+        "capacity": 172.8
+      },
+      {
+        "name": "Tunisia",
+        "iso3": "TUN",
+        "plants": 8,
+        "capacity": 182.6
+      },
+      {
+        "name": "Mauritius",
+        "iso3": "MUS",
+        "plants": 7,
+        "capacity": 103.1
+      },
+      {
+        "name": "Bahrain",
+        "iso3": "BHR",
+        "plants": 6,
+        "capacity": 11.6
+      },
+      {
+        "name": "Bolivia",
+        "iso3": "BOL",
+        "plants": 6,
+        "capacity": 174.2
+      },
+      {
+        "name": "Eritrea",
+        "iso3": "ERI",
+        "plants": 6,
+        "capacity": 22.8
+      },
+      {
+        "name": "Georgia",
+        "iso3": "GEO",
+        "plants": 6,
+        "capacity": 12.9
+      },
+      {
+        "name": "Malta",
+        "iso3": "MLT",
+        "plants": 6,
+        "capacity": 18.7
+      },
+      {
+        "name": "Virgin Islands (U.S.)",
+        "iso3": "VIR",
+        "plants": 6,
+        "capacity": 33.7
+      },
+      {
+        "name": "Costa Rica",
+        "iso3": "CRI",
+        "plants": 5,
+        "capacity": 21.8
+      },
+      {
+        "name": "Democratic Republic of the Congo",
+        "iso3": "COD",
+        "plants": 5,
+        "capacity": 32.4
+      },
+      {
+        "name": "Jamaica",
+        "iso3": "JAM",
+        "plants": 5,
+        "capacity": 77.5
+      },
+      {
+        "name": "Malawi",
+        "iso3": "MWI",
+        "plants": 5,
+        "capacity": 103.6
+      },
+      {
+        "name": "Mayotte",
+        "iso3": "MYT",
+        "plants": 5,
+        "capacity": 14.3
+      },
+      {
+        "name": "Niger",
+        "iso3": "NER",
+        "plants": 5,
+        "capacity": 57.4
+      },
+      {
+        "name": "Palestine",
+        "iso3": "PSE",
+        "plants": 5,
+        "capacity": 37.9
+      },
+      {
+        "name": "Togo",
+        "iso3": "TGO",
+        "plants": 5,
+        "capacity": 81.0
+      },
+      {
+        "name": "Cabo Verde",
+        "iso3": "CPV",
+        "plants": 4,
+        "capacity": 12.4
+      },
+      {
+        "name": "Cameroon",
+        "iso3": "CMR",
+        "plants": 4,
+        "capacity": 66.9
+      },
+      {
+        "name": "Eswatini",
+        "iso3": "SWZ",
+        "plants": 4,
+        "capacity": 14.7
+      },
+      {
+        "name": "Lebanon",
+        "iso3": "LBN",
+        "plants": 4,
+        "capacity": 5.1
+      },
+      {
+        "name": "Montenegro",
+        "iso3": "MNE",
+        "plants": 4,
+        "capacity": 16.9
+      },
+      {
+        "name": "Mozambique",
+        "iso3": "MOZ",
+        "plants": 4,
+        "capacity": 111.3
+      },
+      {
+        "name": "Samoa",
+        "iso3": "WSM",
+        "plants": 4,
+        "capacity": 8.1
+      },
+      {
+        "name": "South Sudan",
+        "iso3": "SSD",
+        "plants": 4,
+        "capacity": 47.6
+      },
+      {
+        "name": "Sudan",
+        "iso3": "SDN",
+        "plants": 4,
+        "capacity": 66.5
+      },
+      {
+        "name": "Tanzania",
+        "iso3": "TZA",
+        "plants": 4,
+        "capacity": 159.4
+      },
+      {
+        "name": "Antigua and Barbuda",
+        "iso3": "ATG",
+        "plants": 3,
+        "capacity": 10.3
+      },
+      {
+        "name": "Belize",
+        "iso3": "BLZ",
+        "plants": 3,
+        "capacity": 4.2
+      },
+      {
+        "name": "Benin",
+        "iso3": "BEN",
+        "plants": 3,
+        "capacity": 27.9
+      },
+      {
+        "name": "Central African Republic",
+        "iso3": "CAF",
+        "plants": 3,
+        "capacity": 48.0
+      },
+      {
+        "name": "Guyana",
+        "iso3": "GUY",
+        "plants": 3,
+        "capacity": 5.5
+      },
+      {
+        "name": "Kosovo",
+        "iso3": "XKX",
+        "plants": 3,
+        "capacity": 16.9
+      },
+      {
+        "name": "Kuwait",
+        "iso3": "KWT",
+        "plants": 3,
+        "capacity": 31.3
+      },
+      {
+        "name": "Lesotho",
+        "iso3": "LSO",
+        "plants": 3,
+        "capacity": 33.1
+      },
+      {
+        "name": "Paraguay",
+        "iso3": "PRY",
+        "plants": 3,
+        "capacity": 4.5
+      },
+      {
+        "name": "Rwanda",
+        "iso3": "RWA",
+        "plants": 3,
+        "capacity": 13.9
+      },
+      {
+        "name": "Sierra Leone",
+        "iso3": "SLE",
+        "plants": 3,
+        "capacity": 11.1
+      },
+      {
+        "name": "Sri Lanka",
+        "iso3": "LKA",
+        "plants": 3,
+        "capacity": 43.4
+      },
+      {
+        "name": "Venezuela",
+        "iso3": "VEN",
+        "plants": 3,
+        "capacity": 13.9
+      },
+      {
+        "name": "Western Sahara",
+        "iso3": "ESH",
+        "plants": 3,
+        "capacity": 106.1
+      },
+      {
+        "name": "Andorra",
+        "iso3": "AND",
+        "plants": 2,
+        "capacity": 3.3
+      },
+      {
+        "name": "Aruba",
+        "iso3": "ABW",
+        "plants": 2,
+        "capacity": 8.8
+      },
+      {
+        "name": "Brunei",
+        "iso3": "BRN",
+        "plants": 2,
+        "capacity": 5.2
+      },
+      {
+        "name": "Burundi",
+        "iso3": "BDI",
+        "plants": 2,
+        "capacity": 14.0
+      },
+      {
+        "name": "French Polynesia",
+        "iso3": "PYF",
+        "plants": 2,
+        "capacity": 18.8
+      },
+      {
+        "name": "Guam",
+        "iso3": "GUM",
+        "plants": 2,
+        "capacity": 97.2
+      },
+      {
+        "name": "Kiribati",
+        "iso3": "KIR",
+        "plants": 2,
+        "capacity": 4.3
+      },
+      {
+        "name": "Micronesia",
+        "iso3": "FSM",
+        "plants": 2,
+        "capacity": 4.3
+      },
+      {
+        "name": "Nepal",
+        "iso3": "NPL",
+        "plants": 2,
+        "capacity": 35.0
+      },
+      {
+        "name": "Seychelles",
+        "iso3": "SYC",
+        "plants": 2,
+        "capacity": 7.1
+      },
+      {
+        "name": "Solomon Islands",
+        "iso3": "SLB",
+        "plants": 2,
+        "capacity": 3.0
+      },
+      {
+        "name": "Suriname",
+        "iso3": "SUR",
+        "plants": 2,
+        "capacity": 8.0
+      },
+      {
+        "name": "Turkmenistan",
+        "iso3": "TKM",
+        "plants": 2,
+        "capacity": 9.0
+      },
+      {
+        "name": "American Samoa",
+        "iso3": "ASM",
+        "plants": 1,
+        "capacity": 1.4
+      },
+      {
+        "name": "Anguilla",
+        "iso3": "AIA",
+        "plants": 1,
+        "capacity": 1.2
+      },
+      {
+        "name": "Bahamas",
+        "iso3": "BHS",
+        "plants": 1,
+        "capacity": 3.5
+      },
+      {
+        "name": "Bermuda",
+        "iso3": "BMU",
+        "plants": 1,
+        "capacity": 6.0
+      },
+      {
+        "name": "Bhutan",
+        "iso3": "BTN",
+        "plants": 1,
+        "capacity": 17.4
+      },
+      {
+        "name": "Bonaire, Sint Eustatius, and Saba",
+        "iso3": "BES",
+        "plants": 1,
+        "capacity": 8.5
+      },
+      {
+        "name": "British Indian Ocean Territory",
+        "iso3": "IOT",
+        "plants": 1,
+        "capacity": 3.8
+      },
+      {
+        "name": "Cayman Islands",
+        "iso3": "CYM",
+        "plants": 1,
+        "capacity": 4.9
+      },
+      {
+        "name": "Cook Islands",
+        "iso3": "COK",
+        "plants": 1,
+        "capacity": 1.1
+      },
+      {
+        "name": "Côte d'Ivoire",
+        "iso3": "CIV",
+        "plants": 1,
+        "capacity": 38.0
+      },
+      {
+        "name": "Ethiopia",
+        "iso3": "ETH",
+        "plants": 1,
+        "capacity": 1.5
+      },
+      {
+        "name": "Guinea-Bissau",
+        "iso3": "GNB",
+        "plants": 1,
+        "capacity": 10.0
+      },
+      {
+        "name": "Hong Kong",
+        "iso3": "HKG",
+        "plants": 1,
+        "capacity": 1.0
+      },
+      {
+        "name": "Jersey",
+        "iso3": "JEY",
+        "plants": 1,
+        "capacity": 4.3
+      },
+      {
+        "name": "Libya",
+        "iso3": "LBY",
+        "plants": 1,
+        "capacity": 500.0
+      },
+      {
+        "name": "Maldives",
+        "iso3": "MDV",
+        "plants": 1,
+        "capacity": 1.9
+      },
+      {
+        "name": "Nauru",
+        "iso3": "NRU",
+        "plants": 1,
+        "capacity": 6.0
+      },
+      {
+        "name": "Palau",
+        "iso3": "PLW",
+        "plants": 1,
+        "capacity": 15.3
+      },
+      {
+        "name": "Papua New Guinea",
+        "iso3": "PNG",
+        "plants": 1,
+        "capacity": 1.0
+      },
+      {
+        "name": "Saint Vincent and the Grenadines",
+        "iso3": "VCT",
+        "plants": 1,
+        "capacity": 1.2
+      },
+      {
+        "name": "Tajikistan",
+        "iso3": "TJK",
+        "plants": 1,
+        "capacity": 1.2
+      },
+      {
+        "name": "The Gambia",
+        "iso3": "GMB",
+        "plants": 1,
+        "capacity": 23.0
+      },
+      {
+        "name": "Tonga",
+        "iso3": "TON",
+        "plants": 1,
+        "capacity": 4.7
+      },
+      {
+        "name": "Vanuatu",
+        "iso3": "VUT",
+        "plants": 1,
+        "capacity": 1.1
+      }
+    ]
+  },
+  "Wind — Onshore": {
+    "unit": "MW",
+    "total_plants": 16523,
+    "total_capacity": 973932.4,
+    "n_countries": 108,
+    "countries": [
+      {
+        "name": "China",
+        "iso3": "CHN",
+        "plants": 5618,
+        "capacity": 469158.3
+      },
+      {
+        "name": "Germany",
+        "iso3": "DEU",
+        "plants": 2049,
+        "capacity": 39890.2
+      },
+      {
+        "name": "United States",
+        "iso3": "USA",
+        "plants": 1199,
+        "capacity": 157421.9
+      },
+      {
+        "name": "France",
+        "iso3": "FRA",
+        "plants": 1147,
+        "capacity": 19994.0
+      },
+      {
+        "name": "Brazil",
+        "iso3": "BRA",
+        "plants": 1069,
+        "capacity": 34709.8
+      },
+      {
+        "name": "Spain",
+        "iso3": "ESP",
+        "plants": 867,
+        "capacity": 26920.9
+      },
+      {
+        "name": "India",
+        "iso3": "IND",
+        "plants": 403,
+        "capacity": 27055.4
+      },
+      {
+        "name": "United Kingdom",
+        "iso3": "GBR",
+        "plants": 374,
+        "capacity": 13002.2
+      },
+      {
+        "name": "Türkiye",
+        "iso3": "TUR",
+        "plants": 309,
+        "capacity": 11142.1
+      },
+      {
+        "name": "Sweden",
+        "iso3": "SWE",
+        "plants": 276,
+        "capacity": 16289.2
+      },
+      {
+        "name": "Italy",
+        "iso3": "ITA",
+        "plants": 270,
+        "capacity": 8215.7
+      },
+      {
+        "name": "Poland",
+        "iso3": "POL",
+        "plants": 236,
+        "capacity": 8244.5
+      },
+      {
+        "name": "Canada",
+        "iso3": "CAN",
+        "plants": 221,
+        "capacity": 17709.0
+      },
+      {
+        "name": "Greece",
+        "iso3": "GRC",
+        "plants": 213,
+        "capacity": 4705.6
+      },
+      {
+        "name": "Portugal",
+        "iso3": "PRT",
+        "plants": 203,
+        "capacity": 5046.1
+      },
+      {
+        "name": "Finland",
+        "iso3": "FIN",
+        "plants": 154,
+        "capacity": 8509.4
+      },
+      {
+        "name": "Japan",
+        "iso3": "JPN",
+        "plants": 149,
+        "capacity": 4297.7
+      },
+      {
+        "name": "Ireland",
+        "iso3": "IRL",
+        "plants": 131,
+        "capacity": 4290.1
+      },
+      {
+        "name": "Austria",
+        "iso3": "AUT",
+        "plants": 129,
+        "capacity": 3090.0
+      },
+      {
+        "name": "Australia",
+        "iso3": "AUS",
+        "plants": 120,
+        "capacity": 14232.2
+      },
+      {
+        "name": "Netherlands",
+        "iso3": "NLD",
+        "plants": 113,
+        "capacity": 4041.3
+      },
+      {
+        "name": "Denmark",
+        "iso3": "DNK",
+        "plants": 110,
+        "capacity": 2225.0
+      },
+      {
+        "name": "Belgium",
+        "iso3": "BEL",
+        "plants": 96,
+        "capacity": 1639.0
+      },
+      {
+        "name": "Vietnam",
+        "iso3": "VNM",
+        "plants": 74,
+        "capacity": 4004.9
+      },
+      {
+        "name": "Argentina",
+        "iso3": "ARG",
+        "plants": 73,
+        "capacity": 4667.0
+      },
+      {
+        "name": "Romania",
+        "iso3": "ROU",
+        "plants": 70,
+        "capacity": 4873.0
+      },
+      {
+        "name": "Mexico",
+        "iso3": "MEX",
+        "plants": 69,
+        "capacity": 7731.0
+      },
+      {
+        "name": "Chile",
+        "iso3": "CHL",
+        "plants": 60,
+        "capacity": 6011.8
+      },
+      {
+        "name": "Norway",
+        "iso3": "NOR",
+        "plants": 54,
+        "capacity": 4687.8
+      },
+      {
+        "name": "South Africa",
+        "iso3": "ZAF",
+        "plants": 42,
+        "capacity": 4263.0
+      },
+      {
+        "name": "South Korea",
+        "iso3": "KOR",
+        "plants": 42,
+        "capacity": 1328.2
+      },
+      {
+        "name": "Pakistan",
+        "iso3": "PAK",
+        "plants": 36,
+        "capacity": 1941.0
+      },
+      {
+        "name": "Russia",
+        "iso3": "RUS",
+        "plants": 33,
+        "capacity": 2605.2
+      },
+      {
+        "name": "Taiwan",
+        "iso3": "TWN",
+        "plants": 33,
+        "capacity": 811.0
+      },
+      {
+        "name": "Uruguay",
+        "iso3": "URY",
+        "plants": 33,
+        "capacity": 1456.4
+      },
+      {
+        "name": "Thailand",
+        "iso3": "THA",
+        "plants": 28,
+        "capacity": 2117.0
+      },
+      {
+        "name": "Kazakhstan",
+        "iso3": "KAZ",
+        "plants": 27,
+        "capacity": 1417.9
+      },
+      {
+        "name": "Lithuania",
+        "iso3": "LTU",
+        "plants": 26,
+        "capacity": 1258.0
+      },
+      {
+        "name": "Croatia",
+        "iso3": "HRV",
+        "plants": 24,
+        "capacity": 990.0
+      },
+      {
+        "name": "Bulgaria",
+        "iso3": "BGR",
+        "plants": 20,
+        "capacity": 608.0
+      },
+      {
+        "name": "Morocco",
+        "iso3": "MAR",
+        "plants": 17,
+        "capacity": 1627.0
+      },
+      {
+        "name": "New Zealand",
+        "iso3": "NZL",
+        "plants": 17,
+        "capacity": 1233.0
+      },
+      {
+        "name": "Egypt",
+        "iso3": "EGY",
+        "plants": 16,
+        "capacity": 2924.0
+      },
+      {
+        "name": "Ukraine",
+        "iso3": "UKR",
+        "plants": 16,
+        "capacity": 542.4
+      },
+      {
+        "name": "Estonia",
+        "iso3": "EST",
+        "plants": 15,
+        "capacity": 688.0
+      },
+      {
+        "name": "Peru",
+        "iso3": "PER",
+        "plants": 13,
+        "capacity": 1447.9
+      },
+      {
+        "name": "Sri Lanka",
+        "iso3": "LKA",
+        "plants": 13,
+        "capacity": 225.0
+      },
+      {
+        "name": "Costa Rica",
+        "iso3": "CRI",
+        "plants": 12,
+        "capacity": 326.6
+      },
+      {
+        "name": "Hungary",
+        "iso3": "HUN",
+        "plants": 11,
+        "capacity": 319.0
+      },
+      {
+        "name": "Dominican Republic",
+        "iso3": "DOM",
+        "plants": 10,
+        "capacity": 457.2
+      },
+      {
+        "name": "Jordan",
+        "iso3": "JOR",
+        "plants": 9,
+        "capacity": 621.0
+      },
+      {
+        "name": "Kenya",
+        "iso3": "KEN",
+        "plants": 9,
+        "capacity": 632.5
+      },
+      {
+        "name": "Philippines",
+        "iso3": "PHL",
+        "plants": 9,
+        "capacity": 522.0
+      },
+      {
+        "name": "Czech Republic",
+        "iso3": "CZE",
+        "plants": 8,
+        "capacity": 151.0
+      },
+      {
+        "name": "Ethiopia",
+        "iso3": "ETH",
+        "plants": 8,
+        "capacity": 664.0
+      },
+      {
+        "name": "Iran",
+        "iso3": "IRN",
+        "plants": 8,
+        "capacity": 347.0
+      },
+      {
+        "name": "Luxembourg",
+        "iso3": "LUX",
+        "plants": 8,
+        "capacity": 131.6
+      },
+      {
+        "name": "Serbia",
+        "iso3": "SRB",
+        "plants": 7,
+        "capacity": 594.1
+      },
+      {
+        "name": "Panama",
+        "iso3": "PAN",
+        "plants": 6,
+        "capacity": 336.5
+      },
+      {
+        "name": "Bosnia and Herzegovina",
+        "iso3": "BIH",
+        "plants": 5,
+        "capacity": 244.0
+      },
+      {
+        "name": "Cyprus",
+        "iso3": "CYP",
+        "plants": 5,
+        "capacity": 156.0
+      },
+      {
+        "name": "Honduras",
+        "iso3": "HND",
+        "plants": 5,
+        "capacity": 235.0
+      },
+      {
+        "name": "Nicaragua",
+        "iso3": "NIC",
+        "plants": 5,
+        "capacity": 189.0
+      },
+      {
+        "name": "Western Sahara",
+        "iso3": "ESH",
+        "plants": 5,
+        "capacity": 813.0
+      },
+      {
+        "name": "Bolivia",
+        "iso3": "BOL",
+        "plants": 4,
+        "capacity": 132.0
+      },
+      {
+        "name": "Curaçao",
+        "iso3": "CUW",
+        "plants": 4,
+        "capacity": 69.5
+      },
+      {
+        "name": "Jamaica",
+        "iso3": "JAM",
+        "plants": 4,
+        "capacity": 99.3
+      },
+      {
+        "name": "Switzerland",
+        "iso3": "CHE",
+        "plants": 4,
+        "capacity": 55.0
+      },
+      {
+        "name": "Uzbekistan",
+        "iso3": "UZB",
+        "plants": 4,
+        "capacity": 1600.0
+      },
+      {
+        "name": "Guadeloupe",
+        "iso3": "GLP",
+        "plants": 3,
+        "capacity": 41.0
+      },
+      {
+        "name": "Guatemala",
+        "iso3": "GTM",
+        "plants": 3,
+        "capacity": 106.0
+      },
+      {
+        "name": "Indonesia",
+        "iso3": "IDN",
+        "plants": 3,
+        "capacity": 157.0
+      },
+      {
+        "name": "Israel",
+        "iso3": "ISR",
+        "plants": 3,
+        "capacity": 309.0
+      },
+      {
+        "name": "Latvia",
+        "iso3": "LVA",
+        "plants": 3,
+        "capacity": 100.0
+      },
+      {
+        "name": "Mongolia",
+        "iso3": "MNG",
+        "plants": 3,
+        "capacity": 155.0
+      },
+      {
+        "name": "Senegal",
+        "iso3": "SEN",
+        "plants": 3,
+        "capacity": 158.0
+      },
+      {
+        "name": "United Arab Emirates",
+        "iso3": "ARE",
+        "plants": 3,
+        "capacity": 99.0
+      },
+      {
+        "name": "Colombia",
+        "iso3": "COL",
+        "plants": 2,
+        "capacity": 80.0
+      },
+      {
+        "name": "Ecuador",
+        "iso3": "ECU",
+        "plants": 2,
+        "capacity": 66.0
+      },
+      {
+        "name": "Faroe Islands",
+        "iso3": "FRO",
+        "plants": 2,
+        "capacity": 37.0
+      },
+      {
+        "name": "Kosovo",
+        "iso3": "XKX",
+        "plants": 2,
+        "capacity": 135.0
+      },
+      {
+        "name": "Laos",
+        "iso3": "LAO",
+        "plants": 2,
+        "capacity": 850.0
+      },
+      {
+        "name": "Mauritania",
+        "iso3": "MRT",
+        "plants": 2,
+        "capacity": 130.0
+      },
+      {
+        "name": "Montenegro",
+        "iso3": "MNE",
+        "plants": 2,
+        "capacity": 118.0
+      },
+      {
+        "name": "New Caledonia",
+        "iso3": "NCL",
+        "plants": 2,
+        "capacity": 31.5
+      },
+      {
+        "name": "North Macedonia",
+        "iso3": "MKD",
+        "plants": 2,
+        "capacity": 73.0
+      },
+      {
+        "name": "Puerto Rico",
+        "iso3": "PRI",
+        "plants": 2,
+        "capacity": 127.0
+      },
+      {
+        "name": "Tunisia",
+        "iso3": "TUN",
+        "plants": 2,
+        "capacity": 65.0
+      },
+      {
+        "name": "Åland Islands",
+        "iso3": "ALA",
+        "plants": 1,
+        "capacity": 14.0
+      },
+      {
+        "name": "Algeria",
+        "iso3": "DZA",
+        "plants": 1,
+        "capacity": 10.0
+      },
+      {
+        "name": "Angola",
+        "iso3": "AGO",
+        "plants": 1,
+        "capacity": 50.0
+      },
+      {
+        "name": "Aruba",
+        "iso3": "ABW",
+        "plants": 1,
+        "capacity": 30.0
+      },
+      {
+        "name": "Azerbaijan",
+        "iso3": "AZE",
+        "plants": 1,
+        "capacity": 50.0
+      },
+      {
+        "name": "Bangladesh",
+        "iso3": "BGD",
+        "plants": 1,
+        "capacity": 60.0
+      },
+      {
+        "name": "Bonaire, Sint Eustatius, and Saba",
+        "iso3": "BES",
+        "plants": 1,
+        "capacity": 11.0
+      },
+      {
+        "name": "Cabo Verde",
+        "iso3": "CPV",
+        "plants": 1,
+        "capacity": 13.0
+      },
+      {
+        "name": "Djibouti",
+        "iso3": "DJI",
+        "plants": 1,
+        "capacity": 59.0
+      },
+      {
+        "name": "El Salvador",
+        "iso3": "SLV",
+        "plants": 1,
+        "capacity": 54.0
+      },
+      {
+        "name": "Fiji",
+        "iso3": "FJI",
+        "plants": 1,
+        "capacity": 10.0
+      },
+      {
+        "name": "Georgia",
+        "iso3": "GEO",
+        "plants": 1,
+        "capacity": 20.7
+      },
+      {
+        "name": "Kuwait",
+        "iso3": "KWT",
+        "plants": 1,
+        "capacity": 10.0
+      },
+      {
+        "name": "Madagascar",
+        "iso3": "MDG",
+        "plants": 1,
+        "capacity": 16.0
+      },
+      {
+        "name": "Martinique",
+        "iso3": "MTQ",
+        "plants": 1,
+        "capacity": 14.0
+      },
+      {
+        "name": "Myanmar",
+        "iso3": "MMR",
+        "plants": 1,
+        "capacity": 210.0
+      },
+      {
+        "name": "Nigeria",
+        "iso3": "NGA",
+        "plants": 1,
+        "capacity": 10.0
+      },
+      {
+        "name": "Oman",
+        "iso3": "OMN",
+        "plants": 1,
+        "capacity": 50.0
+      },
+      {
+        "name": "Réunion",
+        "iso3": "REU",
+        "plants": 1,
+        "capacity": 19.8
+      },
+      {
+        "name": "Saudi Arabia",
+        "iso3": "SAU",
+        "plants": 1,
+        "capacity": 400.0
+      }
+    ]
+  },
+  "Wind — Offshore": {
+    "unit": "MW",
+    "total_plants": 367,
+    "total_capacity": 91377.7,
+    "n_countries": 20,
+    "countries": [
+      {
+        "name": "China",
+        "iso3": "CHN",
+        "plants": 156,
+        "capacity": 45807.4
+      },
+      {
+        "name": "United Kingdom",
+        "iso3": "GBR",
+        "plants": 49,
+        "capacity": 15963.0
+      },
+      {
+        "name": "Vietnam",
+        "iso3": "VNM",
+        "plants": 35,
+        "capacity": 1834.5
+      },
+      {
+        "name": "Germany",
+        "iso3": "DEU",
+        "plants": 32,
+        "capacity": 9026.0
+      },
+      {
+        "name": "Netherlands",
+        "iso3": "NLD",
+        "plants": 22,
+        "capacity": 6836.0
+      },
+      {
+        "name": "Denmark",
+        "iso3": "DNK",
+        "plants": 16,
+        "capacity": 2652.6
+      },
+      {
+        "name": "Taiwan",
+        "iso3": "TWN",
+        "plants": 12,
+        "capacity": 3585.2
+      },
+      {
+        "name": "Belgium",
+        "iso3": "BEL",
+        "plants": 11,
+        "capacity": 2256.0
+      },
+      {
+        "name": "Japan",
+        "iso3": "JPN",
+        "plants": 6,
+        "capacity": 421.0
+      },
+      {
+        "name": "Norway",
+        "iso3": "NOR",
+        "plants": 6,
+        "capacity": 138.0
+      },
+      {
+        "name": "France",
+        "iso3": "FRA",
+        "plants": 5,
+        "capacity": 1995.0
+      },
+      {
+        "name": "South Korea",
+        "iso3": "KOR",
+        "plants": 5,
+        "capacity": 321.0
+      },
+      {
+        "name": "Sweden",
+        "iso3": "SWE",
+        "plants": 3,
+        "capacity": 188.0
+      },
+      {
+        "name": "United States",
+        "iso3": "USA",
+        "plants": 3,
+        "capacity": 172.0
+      },
+      {
+        "name": "Åland Islands",
+        "iso3": "ALA",
+        "plants": 1,
+        "capacity": 40.0
+      },
+      {
+        "name": "Finland",
+        "iso3": "FIN",
+        "plants": 1,
+        "capacity": 42.0
+      },
+      {
+        "name": "Ireland",
+        "iso3": "IRL",
+        "plants": 1,
+        "capacity": 25.0
+      },
+      {
+        "name": "Italy",
+        "iso3": "ITA",
+        "plants": 1,
+        "capacity": 30.0
+      },
+      {
+        "name": "Portugal",
+        "iso3": "PRT",
+        "plants": 1,
+        "capacity": 25.0
+      },
+      {
+        "name": "Spain",
+        "iso3": "ESP",
+        "plants": 1,
+        "capacity": 20.0
+      }
+    ]
+  },
+  "Hydropower": {
+    "unit": "MW",
+    "total_plants": 4624,
+    "total_capacity": 1266130.0,
+    "n_countries": 129,
+    "countries": [
+      {
+        "name": "China",
+        "iso3": "CHN",
+        "plants": 890,
+        "capacity": 368137.0
+      },
+      {
+        "name": "United States",
+        "iso3": "USA",
+        "plants": 411,
+        "capacity": 95379.0
+      },
+      {
+        "name": "Norway",
+        "iso3": "NOR",
+        "plants": 227,
+        "capacity": 28652.0
+      },
+      {
+        "name": "India",
+        "iso3": "IND",
+        "plants": 224,
+        "capacity": 51082.0
+      },
+      {
+        "name": "Japan",
+        "iso3": "JPN",
+        "plants": 213,
+        "capacity": 40288.0
+      },
+      {
+        "name": "Canada",
+        "iso3": "CAN",
+        "plants": 197,
+        "capacity": 80889.0
+      },
+      {
+        "name": "Brazil",
+        "iso3": "BRA",
+        "plants": 189,
+        "capacity": 109512.0
+      },
+      {
+        "name": "France",
+        "iso3": "FRA",
+        "plants": 155,
+        "capacity": 21202.0
+      },
+      {
+        "name": "Türkiye",
+        "iso3": "TUR",
+        "plants": 154,
+        "capacity": 26324.0
+      },
+      {
+        "name": "Italy",
+        "iso3": "ITA",
+        "plants": 122,
+        "capacity": 13441.0
+      },
+      {
+        "name": "Sweden",
+        "iso3": "SWE",
+        "plants": 119,
+        "capacity": 13778.0
+      },
+      {
+        "name": "Spain",
+        "iso3": "ESP",
+        "plants": 117,
+        "capacity": 16259.0
+      },
+      {
+        "name": "Vietnam",
+        "iso3": "VNM",
+        "plants": 109,
+        "capacity": 17769.0
+      },
+      {
+        "name": "Switzerland",
+        "iso3": "CHE",
+        "plants": 100,
+        "capacity": 14149.0
+      },
+      {
+        "name": "Austria",
+        "iso3": "AUT",
+        "plants": 85,
+        "capacity": 12786.0
+      },
+      {
+        "name": "Russia",
+        "iso3": "RUS",
+        "plants": 79,
+        "capacity": 52173.0
+      },
+      {
+        "name": "Laos",
+        "iso3": "LAO",
+        "plants": 47,
+        "capacity": 9865.0
+      },
+      {
+        "name": "Romania",
+        "iso3": "ROU",
+        "plants": 44,
+        "capacity": 6294.0
+      },
+      {
+        "name": "Australia",
+        "iso3": "AUS",
+        "plants": 42,
+        "capacity": 8201.0
+      },
+      {
+        "name": "Portugal",
+        "iso3": "PRT",
+        "plants": 40,
+        "capacity": 7783.0
+      },
+      {
+        "name": "Chile",
+        "iso3": "CHL",
+        "plants": 37,
+        "capacity": 6166.0
+      },
+      {
+        "name": "Germany",
+        "iso3": "DEU",
+        "plants": 36,
+        "capacity": 7141.0
+      },
+      {
+        "name": "Mexico",
+        "iso3": "MEX",
+        "plants": 36,
+        "capacity": 12173.0
+      },
+      {
+        "name": "Nepal",
+        "iso3": "NPL",
+        "plants": 35,
+        "capacity": 2437.0
+      },
+      {
+        "name": "Indonesia",
+        "iso3": "IDN",
+        "plants": 34,
+        "capacity": 5542.0
+      },
+      {
+        "name": "Finland",
+        "iso3": "FIN",
+        "plants": 33,
+        "capacity": 2545.0
+      },
+      {
+        "name": "Colombia",
+        "iso3": "COL",
+        "plants": 32,
+        "capacity": 12117.0
+      },
+      {
+        "name": "New Zealand",
+        "iso3": "NZL",
+        "plants": 31,
+        "capacity": 5125.0
+      },
+      {
+        "name": "Argentina",
+        "iso3": "ARG",
+        "plants": 29,
+        "capacity": 12355.0
+      },
+      {
+        "name": "Peru",
+        "iso3": "PER",
+        "plants": 29,
+        "capacity": 5845.0
+      },
+      {
+        "name": "Iran",
+        "iso3": "IRN",
+        "plants": 26,
+        "capacity": 12206.0
+      },
+      {
+        "name": "Myanmar",
+        "iso3": "MMR",
+        "plants": 23,
+        "capacity": 3214.0
+      },
+      {
+        "name": "Ecuador",
+        "iso3": "ECU",
+        "plants": 22,
+        "capacity": 5063.0
+      },
+      {
+        "name": "Georgia",
+        "iso3": "GEO",
+        "plants": 22,
+        "capacity": 2975.0
+      },
+      {
+        "name": "Pakistan",
+        "iso3": "PAK",
+        "plants": 21,
+        "capacity": 11460.0
+      },
+      {
+        "name": "United Kingdom",
+        "iso3": "GBR",
+        "plants": 21,
+        "capacity": 4139.0
+      },
+      {
+        "name": "Philippines",
+        "iso3": "PHL",
+        "plants": 19,
+        "capacity": 3473.0
+      },
+      {
+        "name": "South Korea",
+        "iso3": "KOR",
+        "plants": 19,
+        "capacity": 6155.0
+      },
+      {
+        "name": "Taiwan",
+        "iso3": "TWN",
+        "plants": 18,
+        "capacity": 4480.0
+      },
+      {
+        "name": "Costa Rica",
+        "iso3": "CRI",
+        "plants": 17,
+        "capacity": 1741.0
+      },
+      {
+        "name": "North Korea",
+        "iso3": "PRK",
+        "plants": 17,
+        "capacity": 3267.0
+      },
+      {
+        "name": "Slovenia",
+        "iso3": "SVN",
+        "plants": 17,
+        "capacity": 1070.0
+      },
+      {
+        "name": "Malaysia",
+        "iso3": "MYS",
+        "plants": 16,
+        "capacity": 6199.0
+      },
+      {
+        "name": "Sri Lanka",
+        "iso3": "LKA",
+        "plants": 16,
+        "capacity": 1495.0
+      },
+      {
+        "name": "Bosnia and Herzegovina",
+        "iso3": "BIH",
+        "plants": 15,
+        "capacity": 2156.0
+      },
+      {
+        "name": "Panama",
+        "iso3": "PAN",
+        "plants": 15,
+        "capacity": 1496.0
+      },
+      {
+        "name": "Greece",
+        "iso3": "GRC",
+        "plants": 14,
+        "capacity": 3119.0
+      },
+      {
+        "name": "Uzbekistan",
+        "iso3": "UZB",
+        "plants": 14,
+        "capacity": 1902.0
+      },
+      {
+        "name": "Bulgaria",
+        "iso3": "BGR",
+        "plants": 13,
+        "capacity": 2512.0
+      },
+      {
+        "name": "Democratic Republic of the Congo",
+        "iso3": "COD",
+        "plants": 13,
+        "capacity": 2898.0
+      },
+      {
+        "name": "Ethiopia",
+        "iso3": "ETH",
+        "plants": 13,
+        "capacity": 9201.0
+      },
+      {
+        "name": "Thailand",
+        "iso3": "THA",
+        "plants": 13,
+        "capacity": 4036.0
+      },
+      {
+        "name": "Croatia",
+        "iso3": "HRV",
+        "plants": 12,
+        "capacity": 1750.0
+      },
+      {
+        "name": "Morocco",
+        "iso3": "MAR",
+        "plants": 12,
+        "capacity": 1921.0
+      },
+      {
+        "name": "Guatemala",
+        "iso3": "GTM",
+        "plants": 10,
+        "capacity": 952.0
+      },
+      {
+        "name": "Iceland",
+        "iso3": "ISL",
+        "plants": 10,
+        "capacity": 1928.0
+      },
+      {
+        "name": "Slovakia",
+        "iso3": "SVK",
+        "plants": 10,
+        "capacity": 2089.0
+      },
+      {
+        "name": "Ukraine",
+        "iso3": "UKR",
+        "plants": 10,
+        "capacity": 6247.0
+      },
+      {
+        "name": "Armenia",
+        "iso3": "ARM",
+        "plants": 9,
+        "capacity": 960.0
+      },
+      {
+        "name": "Bolivia",
+        "iso3": "BOL",
+        "plants": 9,
+        "capacity": 731.0
+      },
+      {
+        "name": "Albania",
+        "iso3": "ALB",
+        "plants": 8,
+        "capacity": 1770.0
+      },
+      {
+        "name": "Angola",
+        "iso3": "AGO",
+        "plants": 8,
+        "capacity": 3654.0
+      },
+      {
+        "name": "Bhutan",
+        "iso3": "BTN",
+        "plants": 8,
+        "capacity": 3464.0
+      },
+      {
+        "name": "Iraq",
+        "iso3": "IRQ",
+        "plants": 8,
+        "capacity": 2586.0
+      },
+      {
+        "name": "Nigeria",
+        "iso3": "NGA",
+        "plants": 8,
+        "capacity": 2848.0
+      },
+      {
+        "name": "Poland",
+        "iso3": "POL",
+        "plants": 8,
+        "capacity": 2101.0
+      },
+      {
+        "name": "Serbia",
+        "iso3": "SRB",
+        "plants": 8,
+        "capacity": 1480.0
+      },
+      {
+        "name": "Tajikistan",
+        "iso3": "TJK",
+        "plants": 8,
+        "capacity": 5834.0
+      },
+      {
+        "name": "Czech Republic",
+        "iso3": "CZE",
+        "plants": 7,
+        "capacity": 1819.0
+      },
+      {
+        "name": "Dominican Republic",
+        "iso3": "DOM",
+        "plants": 7,
+        "capacity": 484.0
+      },
+      {
+        "name": "Kenya",
+        "iso3": "KEN",
+        "plants": 7,
+        "capacity": 762.0
+      },
+      {
+        "name": "Kyrgyzstan",
+        "iso3": "KGZ",
+        "plants": 7,
+        "capacity": 3154.0
+      },
+      {
+        "name": "South Africa",
+        "iso3": "ZAF",
+        "plants": 7,
+        "capacity": 3534.0
+      },
+      {
+        "name": "Uganda",
+        "iso3": "UGA",
+        "plants": 7,
+        "capacity": 1497.0
+      },
+      {
+        "name": "Azerbaijan",
+        "iso3": "AZE",
+        "plants": 6,
+        "capacity": 1186.0
+      },
+      {
+        "name": "Cambodia",
+        "iso3": "KHM",
+        "plants": 6,
+        "capacity": 1298.0
+      },
+      {
+        "name": "Cameroon",
+        "iso3": "CMR",
+        "plants": 6,
+        "capacity": 1405.0
+      },
+      {
+        "name": "Côte d'Ivoire",
+        "iso3": "CIV",
+        "plants": 6,
+        "capacity": 966.0
+      },
+      {
+        "name": "Egypt",
+        "iso3": "EGY",
+        "plants": 6,
+        "capacity": 2874.0
+      },
+      {
+        "name": "Honduras",
+        "iso3": "HND",
+        "plants": 6,
+        "capacity": 643.0
+      },
+      {
+        "name": "Kazakhstan",
+        "iso3": "KAZ",
+        "plants": 6,
+        "capacity": 2498.0
+      },
+      {
+        "name": "North Macedonia",
+        "iso3": "MKD",
+        "plants": 6,
+        "capacity": 524.0
+      },
+      {
+        "name": "Tanzania",
+        "iso3": "TZA",
+        "plants": 6,
+        "capacity": 2723.0
+      },
+      {
+        "name": "Venezuela",
+        "iso3": "VEN",
+        "plants": 6,
+        "capacity": 16010.0
+      },
+      {
+        "name": "Zambia",
+        "iso3": "ZMB",
+        "plants": 6,
+        "capacity": 4128.0
+      },
+      {
+        "name": "Afghanistan",
+        "iso3": "AFG",
+        "plants": 5,
+        "capacity": 354.0
+      },
+      {
+        "name": "El Salvador",
+        "iso3": "SLV",
+        "plants": 4,
+        "capacity": 599.0
+      },
+      {
+        "name": "Gabon",
+        "iso3": "GAB",
+        "plants": 4,
+        "capacity": 324.0
+      },
+      {
+        "name": "Ireland",
+        "iso3": "IRL",
+        "plants": 4,
+        "capacity": 460.0
+      },
+      {
+        "name": "Mali",
+        "iso3": "MLI",
+        "plants": 4,
+        "capacity": 450.0
+      },
+      {
+        "name": "Papua New Guinea",
+        "iso3": "PNG",
+        "plants": 4,
+        "capacity": 224.0
+      },
+      {
+        "name": "Belgium",
+        "iso3": "BEL",
+        "plants": 3,
+        "capacity": 1308.0
+      },
+      {
+        "name": "Ghana",
+        "iso3": "GHA",
+        "plants": 3,
+        "capacity": 1584.0
+      },
+      {
+        "name": "Guinea",
+        "iso3": "GIN",
+        "plants": 3,
+        "capacity": 770.0
+      },
+      {
+        "name": "Latvia",
+        "iso3": "LVA",
+        "plants": 3,
+        "capacity": 1536.0
+      },
+      {
+        "name": "Lebanon",
+        "iso3": "LBN",
+        "plants": 3,
+        "capacity": 190.0
+      },
+      {
+        "name": "Malawi",
+        "iso3": "MWI",
+        "plants": 3,
+        "capacity": 351.0
+      },
+      {
+        "name": "Mozambique",
+        "iso3": "MOZ",
+        "plants": 3,
+        "capacity": 2171.0
+      },
+      {
+        "name": "Sudan",
+        "iso3": "SDN",
+        "plants": 3,
+        "capacity": 1850.0
+      },
+      {
+        "name": "Syria",
+        "iso3": "SYR",
+        "plants": 3,
+        "capacity": 1585.0
+      },
+      {
+        "name": "Uruguay",
+        "iso3": "URY",
+        "plants": 3,
+        "capacity": 593.0
+      },
+      {
+        "name": "Algeria",
+        "iso3": "DZA",
+        "plants": 2,
+        "capacity": 172.0
+      },
+      {
+        "name": "Fiji",
+        "iso3": "FJI",
+        "plants": 2,
+        "capacity": 120.0
+      },
+      {
+        "name": "Israel",
+        "iso3": "ISR",
+        "plants": 2,
+        "capacity": 644.0
+      },
+      {
+        "name": "Lithuania",
+        "iso3": "LTU",
+        "plants": 2,
+        "capacity": 1001.0
+      },
+      {
+        "name": "Montenegro",
+        "iso3": "MNE",
+        "plants": 2,
+        "capacity": 649.0
+      },
+      {
+        "name": "Nicaragua",
+        "iso3": "NIC",
+        "plants": 2,
+        "capacity": 104.0
+      },
+      {
+        "name": "Congo",
+        "iso3": "COG",
+        "plants": 2,
+        "capacity": 194.0
+      },
+      {
+        "name": "Andorra",
+        "iso3": "AND",
+        "plants": 1,
+        "capacity": 45.0
+      },
+      {
+        "name": "Bangladesh",
+        "iso3": "BGD",
+        "plants": 1,
+        "capacity": 230.0
+      },
+      {
+        "name": "Burundi",
+        "iso3": "BDI",
+        "plants": 1,
+        "capacity": 35.0
+      },
+      {
+        "name": "Equatorial Guinea",
+        "iso3": "GNQ",
+        "plants": 1,
+        "capacity": 120.0
+      },
+      {
+        "name": "French Guiana",
+        "iso3": "GUF",
+        "plants": 1,
+        "capacity": 116.0
+      },
+      {
+        "name": "Greenland",
+        "iso3": "GRL",
+        "plants": 1,
+        "capacity": 45.0
+      },
+      {
+        "name": "Kosovo",
+        "iso3": "XKX",
+        "plants": 1,
+        "capacity": 35.0
+      },
+      {
+        "name": "Liberia",
+        "iso3": "LBR",
+        "plants": 1,
+        "capacity": 88.0
+      },
+      {
+        "name": "Luxembourg",
+        "iso3": "LUX",
+        "plants": 1,
+        "capacity": 1294.0
+      },
+      {
+        "name": "Madagascar",
+        "iso3": "MDG",
+        "plants": 1,
+        "capacity": 91.0
+      },
+      {
+        "name": "Mauritius",
+        "iso3": "MUS",
+        "plants": 1,
+        "capacity": 30.0
+      },
+      {
+        "name": "Moldova",
+        "iso3": "MDA",
+        "plants": 1,
+        "capacity": 48.0
+      },
+      {
+        "name": "Namibia",
+        "iso3": "NAM",
+        "plants": 1,
+        "capacity": 332.0
+      },
+      {
+        "name": "New Caledonia",
+        "iso3": "NCL",
+        "plants": 1,
+        "capacity": 68.0
+      },
+      {
+        "name": "Paraguay",
+        "iso3": "PRY",
+        "plants": 1,
+        "capacity": 210.0
+      },
+      {
+        "name": "Puerto Rico",
+        "iso3": "PRI",
+        "plants": 1,
+        "capacity": 34.0
+      },
+      {
+        "name": "Rwanda",
+        "iso3": "RWA",
+        "plants": 1,
+        "capacity": 44.0
+      },
+      {
+        "name": "Sierra Leone",
+        "iso3": "SLE",
+        "plants": 1,
+        "capacity": 50.0
+      },
+      {
+        "name": "Suriname",
+        "iso3": "SUR",
+        "plants": 1,
+        "capacity": 180.0
+      },
+      {
+        "name": "Togo",
+        "iso3": "TGO",
+        "plants": 1,
+        "capacity": 66.0
+      },
+      {
+        "name": "United Arab Emirates",
+        "iso3": "ARE",
+        "plants": 1,
+        "capacity": 250.0
+      }
+    ]
+  },
+  "Nuclear": {
+    "unit": "MW",
+    "total_plants": 421,
+    "total_capacity": 401341.0,
+    "n_countries": 32,
+    "countries": [
+      {
+        "name": "United States",
+        "iso3": "USA",
+        "plants": 94,
+        "capacity": 102475.0
+      },
+      {
+        "name": "China",
+        "iso3": "CHN",
+        "plants": 58,
+        "capacity": 60898.0
+      },
+      {
+        "name": "France",
+        "iso3": "FRA",
+        "plants": 57,
+        "capacity": 65690.0
+      },
+      {
+        "name": "Russia",
+        "iso3": "RUS",
+        "plants": 36,
+        "capacity": 28576.0
+      },
+      {
+        "name": "South Korea",
+        "iso3": "KOR",
+        "plants": 26,
+        "capacity": 27071.0
+      },
+      {
+        "name": "India",
+        "iso3": "IND",
+        "plants": 21,
+        "capacity": 8240.0
+      },
+      {
+        "name": "Canada",
+        "iso3": "CAN",
+        "plants": 19,
+        "capacity": 14629.0
+      },
+      {
+        "name": "Ukraine",
+        "iso3": "UKR",
+        "plants": 15,
+        "capacity": 13835.0
+      },
+      {
+        "name": "Japan",
+        "iso3": "JPN",
+        "plants": 14,
+        "capacity": 13253.0
+      },
+      {
+        "name": "United Kingdom",
+        "iso3": "GBR",
+        "plants": 9,
+        "capacity": 6534.0
+      },
+      {
+        "name": "Spain",
+        "iso3": "ESP",
+        "plants": 7,
+        "capacity": 7408.0
+      },
+      {
+        "name": "Czech Republic",
+        "iso3": "CZE",
+        "plants": 6,
+        "capacity": 4164.0
+      },
+      {
+        "name": "Pakistan",
+        "iso3": "PAK",
+        "plants": 6,
+        "capacity": 3530.0
+      },
+      {
+        "name": "Sweden",
+        "iso3": "SWE",
+        "plants": 6,
+        "capacity": 7184.0
+      },
+      {
+        "name": "Belgium",
+        "iso3": "BEL",
+        "plants": 5,
+        "capacity": 4096.0
+      },
+      {
+        "name": "Finland",
+        "iso3": "FIN",
+        "plants": 5,
+        "capacity": 4622.0
+      },
+      {
+        "name": "Slovakia",
+        "iso3": "SVK",
+        "plants": 5,
+        "capacity": 2471.0
+      },
+      {
+        "name": "Hungary",
+        "iso3": "HUN",
+        "plants": 4,
+        "capacity": 2027.0
+      },
+      {
+        "name": "Switzerland",
+        "iso3": "CHE",
+        "plants": 4,
+        "capacity": 3095.0
+      },
+      {
+        "name": "United Arab Emirates",
+        "iso3": "ARE",
+        "plants": 4,
+        "capacity": 5668.0
+      },
+      {
+        "name": "Argentina",
+        "iso3": "ARG",
+        "plants": 3,
+        "capacity": 1763.0
+      },
+      {
+        "name": "Belarus",
+        "iso3": "BLR",
+        "plants": 2,
+        "capacity": 2388.0
+      },
+      {
+        "name": "Brazil",
+        "iso3": "BRA",
+        "plants": 2,
+        "capacity": 1990.0
+      },
+      {
+        "name": "Bulgaria",
+        "iso3": "BGR",
+        "plants": 2,
+        "capacity": 2080.0
+      },
+      {
+        "name": "Mexico",
+        "iso3": "MEX",
+        "plants": 2,
+        "capacity": 1608.0
+      },
+      {
+        "name": "Romania",
+        "iso3": "ROU",
+        "plants": 2,
+        "capacity": 1411.0
+      },
+      {
+        "name": "South Africa",
+        "iso3": "ZAF",
+        "plants": 2,
+        "capacity": 1940.0
+      },
+      {
+        "name": "Armenia",
+        "iso3": "ARM",
+        "plants": 1,
+        "capacity": 448.0
+      },
+      {
+        "name": "Iran",
+        "iso3": "IRN",
+        "plants": 1,
+        "capacity": 1000.0
+      },
+      {
+        "name": "Netherlands",
+        "iso3": "NLD",
+        "plants": 1,
+        "capacity": 515.0
+      },
+      {
+        "name": "North Korea",
+        "iso3": "PRK",
+        "plants": 1,
+        "capacity": 5.0
+      },
+      {
+        "name": "Slovenia",
+        "iso3": "SVN",
+        "plants": 1,
+        "capacity": 727.0
+      }
+    ]
+  },
+  "Coal": {
+    "unit": "MW",
+    "total_plants": 6509,
+    "total_capacity": 2198970.1,
+    "n_countries": 73,
+    "countries": [
+      {
+        "name": "China",
+        "iso3": "CHN",
+        "plants": 3248,
+        "capacity": 1235578.8
+      },
+      {
+        "name": "India",
+        "iso3": "IND",
+        "plants": 854,
+        "capacity": 249757.7
+      },
+      {
+        "name": "United States",
+        "iso3": "USA",
+        "plants": 384,
+        "capacity": 187215.6
+      },
+      {
+        "name": "Indonesia",
+        "iso3": "IDN",
+        "plants": 287,
+        "capacity": 60704.6
+      },
+      {
+        "name": "Russia",
+        "iso3": "RUS",
+        "plants": 277,
+        "capacity": 37193.0
+      },
+      {
+        "name": "Japan",
+        "iso3": "JPN",
+        "plants": 145,
+        "capacity": 53000.0
+      },
+      {
+        "name": "Poland",
+        "iso3": "POL",
+        "plants": 129,
+        "capacity": 27262.0
+      },
+      {
+        "name": "Kazakhstan",
+        "iso3": "KAZ",
+        "plants": 97,
+        "capacity": 13251.0
+      },
+      {
+        "name": "South Africa",
+        "iso3": "ZAF",
+        "plants": 91,
+        "capacity": 45024.1
+      },
+      {
+        "name": "South Korea",
+        "iso3": "KOR",
+        "plants": 81,
+        "capacity": 41745.0
+      },
+      {
+        "name": "Türkiye",
+        "iso3": "TUR",
+        "plants": 79,
+        "capacity": 20473.2
+      },
+      {
+        "name": "Vietnam",
+        "iso3": "VNM",
+        "plants": 74,
+        "capacity": 27719.0
+      },
+      {
+        "name": "Czech Republic",
+        "iso3": "CZE",
+        "plants": 65,
+        "capacity": 6803.6
+      },
+      {
+        "name": "Philippines",
+        "iso3": "PHL",
+        "plants": 65,
+        "capacity": 12642.4
+      },
+      {
+        "name": "Germany",
+        "iso3": "DEU",
+        "plants": 59,
+        "capacity": 28323.1
+      },
+      {
+        "name": "Australia",
+        "iso3": "AUS",
+        "plants": 52,
+        "capacity": 22629.0
+      },
+      {
+        "name": "Taiwan",
+        "iso3": "TWN",
+        "plants": 48,
+        "capacity": 14999.0
+      },
+      {
+        "name": "North Korea",
+        "iso3": "PRK",
+        "plants": 45,
+        "capacity": 3250.0
+      },
+      {
+        "name": "Bulgaria",
+        "iso3": "BGR",
+        "plants": 26,
+        "capacity": 4115.0
+      },
+      {
+        "name": "Malaysia",
+        "iso3": "MYS",
+        "plants": 25,
+        "capacity": 13280.0
+      },
+      {
+        "name": "Pakistan",
+        "iso3": "PAK",
+        "plants": 22,
+        "capacity": 8329.5
+      },
+      {
+        "name": "Ukraine",
+        "iso3": "UKR",
+        "plants": 20,
+        "capacity": 3640.0
+      },
+      {
+        "name": "Thailand",
+        "iso3": "THA",
+        "plants": 19,
+        "capacity": 5838.0
+      },
+      {
+        "name": "Serbia",
+        "iso3": "SRB",
+        "plants": 18,
+        "capacity": 4785.0
+      },
+      {
+        "name": "Mexico",
+        "iso3": "MEX",
+        "plants": 15,
+        "capacity": 5378.0
+      },
+      {
+        "name": "Canada",
+        "iso3": "CAN",
+        "plants": 14,
+        "capacity": 3080.8
+      },
+      {
+        "name": "Chile",
+        "iso3": "CHL",
+        "plants": 14,
+        "capacity": 3117.0
+      },
+      {
+        "name": "Colombia",
+        "iso3": "COL",
+        "plants": 14,
+        "capacity": 1613.0
+      },
+      {
+        "name": "Mongolia",
+        "iso3": "MNG",
+        "plants": 14,
+        "capacity": 1295.0
+      },
+      {
+        "name": "Bangladesh",
+        "iso3": "BGD",
+        "plants": 13,
+        "capacity": 7230.0
+      },
+      {
+        "name": "Brazil",
+        "iso3": "BRA",
+        "plants": 13,
+        "capacity": 2997.0
+      },
+      {
+        "name": "Morocco",
+        "iso3": "MAR",
+        "plants": 11,
+        "capacity": 4092.0
+      },
+      {
+        "name": "Zimbabwe",
+        "iso3": "ZWE",
+        "plants": 11,
+        "capacity": 1770.0
+      },
+      {
+        "name": "Cambodia",
+        "iso3": "KHM",
+        "plants": 10,
+        "capacity": 1455.0
+      },
+      {
+        "name": "Romania",
+        "iso3": "ROU",
+        "plants": 10,
+        "capacity": 2200.0
+      },
+      {
+        "name": "Uzbekistan",
+        "iso3": "UZB",
+        "plants": 10,
+        "capacity": 2386.0
+      },
+      {
+        "name": "Bosnia and Herzegovina",
+        "iso3": "BIH",
+        "plants": 9,
+        "capacity": 1990.0
+      },
+      {
+        "name": "Israel",
+        "iso3": "ISR",
+        "plants": 9,
+        "capacity": 4325.0
+      },
+      {
+        "name": "Kyrgyzstan",
+        "iso3": "KGZ",
+        "plants": 9,
+        "capacity": 813.0
+      },
+      {
+        "name": "Nigeria",
+        "iso3": "NGA",
+        "plants": 9,
+        "capacity": 344.5
+      },
+      {
+        "name": "Botswana",
+        "iso3": "BWA",
+        "plants": 8,
+        "capacity": 732.0
+      },
+      {
+        "name": "Hong Kong",
+        "iso3": "HKG",
+        "plants": 8,
+        "capacity": 4110.0
+      },
+      {
+        "name": "Dominican Republic",
+        "iso3": "DOM",
+        "plants": 5,
+        "capacity": 1064.0
+      },
+      {
+        "name": "Hungary",
+        "iso3": "HUN",
+        "plants": 5,
+        "capacity": 884.0
+      },
+      {
+        "name": "Kosovo",
+        "iso3": "XKX",
+        "plants": 5,
+        "capacity": 1325.0
+      },
+      {
+        "name": "Mauritius",
+        "iso3": "MUS",
+        "plants": 5,
+        "capacity": 195.0
+      },
+      {
+        "name": "Slovenia",
+        "iso3": "SVN",
+        "plants": 5,
+        "capacity": 1069.0
+      },
+      {
+        "name": "Brunei",
+        "iso3": "BRN",
+        "plants": 4,
+        "capacity": 220.0
+      },
+      {
+        "name": "Greece",
+        "iso3": "GRC",
+        "plants": 4,
+        "capacity": 1655.0
+      },
+      {
+        "name": "Italy",
+        "iso3": "ITA",
+        "plants": 4,
+        "capacity": 1230.0
+      },
+      {
+        "name": "Namibia",
+        "iso3": "NAM",
+        "plants": 4,
+        "capacity": 120.0
+      },
+      {
+        "name": "Netherlands",
+        "iso3": "NLD",
+        "plants": 4,
+        "capacity": 3500.0
+      },
+      {
+        "name": "New Caledonia",
+        "iso3": "NCL",
+        "plants": 4,
+        "capacity": 370.0
+      },
+      {
+        "name": "North Macedonia",
+        "iso3": "MKD",
+        "plants": 4,
+        "capacity": 824.0
+      },
+      {
+        "name": "Tajikistan",
+        "iso3": "TJK",
+        "plants": 4,
+        "capacity": 400.0
+      },
+      {
+        "name": "Argentina",
+        "iso3": "ARG",
+        "plants": 3,
+        "capacity": 525.0
+      },
+      {
+        "name": "Finland",
+        "iso3": "FIN",
+        "plants": 3,
+        "capacity": 903.2
+      },
+      {
+        "name": "France",
+        "iso3": "FRA",
+        "plants": 3,
+        "capacity": 1907.0
+      },
+      {
+        "name": "Guatemala",
+        "iso3": "GTM",
+        "plants": 3,
+        "capacity": 439.0
+      },
+      {
+        "name": "Laos",
+        "iso3": "LAO",
+        "plants": 3,
+        "capacity": 1878.0
+      },
+      {
+        "name": "Madagascar",
+        "iso3": "MDG",
+        "plants": 3,
+        "capacity": 120.0
+      },
+      {
+        "name": "Myanmar",
+        "iso3": "MMR",
+        "plants": 3,
+        "capacity": 150.0
+      },
+      {
+        "name": "New Zealand",
+        "iso3": "NZL",
+        "plants": 3,
+        "capacity": 750.0
+      },
+      {
+        "name": "Sri Lanka",
+        "iso3": "LKA",
+        "plants": 3,
+        "capacity": 900.0
+      },
+      {
+        "name": "Zambia",
+        "iso3": "ZMB",
+        "plants": 3,
+        "capacity": 330.0
+      },
+      {
+        "name": "Senegal",
+        "iso3": "SEN",
+        "plants": 2,
+        "capacity": 155.0
+      },
+      {
+        "name": "Slovakia",
+        "iso3": "SVK",
+        "plants": 2,
+        "capacity": 274.0
+      },
+      {
+        "name": "Spain",
+        "iso3": "ESP",
+        "plants": 2,
+        "capacity": 260.0
+      },
+      {
+        "name": "Croatia",
+        "iso3": "HRV",
+        "plants": 1,
+        "capacity": 217.0
+      },
+      {
+        "name": "Denmark",
+        "iso3": "DNK",
+        "plants": 1,
+        "capacity": 411.0
+      },
+      {
+        "name": "Montenegro",
+        "iso3": "MNE",
+        "plants": 1,
+        "capacity": 225.0
+      },
+      {
+        "name": "Niger",
+        "iso3": "NER",
+        "plants": 1,
+        "capacity": 30.0
+      },
+      {
+        "name": "Panama",
+        "iso3": "PAN",
+        "plants": 1,
+        "capacity": 153.0
+      }
+    ]
+  },
+  "Oil & Gas Plants": {
+    "unit": "MW",
+    "total_plants": 9425,
+    "total_capacity": 2173610.19,
+    "n_countries": 153,
+    "countries": [
+      {
+        "name": "United States",
+        "iso3": "USA",
+        "plants": 2506,
+        "capacity": 561907.3
+      },
+      {
+        "name": "China",
+        "iso3": "CHN",
+        "plants": 710,
+        "capacity": 177503.04
+      },
+      {
+        "name": "Russia",
+        "iso3": "RUS",
+        "plants": 690,
+        "capacity": 110209.58
+      },
+      {
+        "name": "Saudi Arabia",
+        "iso3": "SAU",
+        "plants": 493,
+        "capacity": 96481.5
+      },
+      {
+        "name": "Germany",
+        "iso3": "DEU",
+        "plants": 290,
+        "capacity": 34458.71
+      },
+      {
+        "name": "Iran",
+        "iso3": "IRN",
+        "plants": 278,
+        "capacity": 75282.1
+      },
+      {
+        "name": "Japan",
+        "iso3": "JPN",
+        "plants": 266,
+        "capacity": 96160.4
+      },
+      {
+        "name": "Iraq",
+        "iso3": "IRQ",
+        "plants": 185,
+        "capacity": 39178.4
+      },
+      {
+        "name": "Italy",
+        "iso3": "ITA",
+        "plants": 173,
+        "capacity": 48647.5
+      },
+      {
+        "name": "Mexico",
+        "iso3": "MEX",
+        "plants": 162,
+        "capacity": 52769.0
+      },
+      {
+        "name": "Spain",
+        "iso3": "ESP",
+        "plants": 154,
+        "capacity": 31019.0
+      },
+      {
+        "name": "United Kingdom",
+        "iso3": "GBR",
+        "plants": 141,
+        "capacity": 36625.2
+      },
+      {
+        "name": "Egypt",
+        "iso3": "EGY",
+        "plants": 123,
+        "capacity": 53968.5
+      },
+      {
+        "name": "Canada",
+        "iso3": "CAN",
+        "plants": 122,
+        "capacity": 28552.5
+      },
+      {
+        "name": "Bangladesh",
+        "iso3": "BGD",
+        "plants": 120,
+        "capacity": 20390.5
+      },
+      {
+        "name": "Algeria",
+        "iso3": "DZA",
+        "plants": 116,
+        "capacity": 25503.6
+      },
+      {
+        "name": "Australia",
+        "iso3": "AUS",
+        "plants": 115,
+        "capacity": 17073.1
+      },
+      {
+        "name": "South Korea",
+        "iso3": "KOR",
+        "plants": 111,
+        "capacity": 50394.8
+      },
+      {
+        "name": "Thailand",
+        "iso3": "THA",
+        "plants": 110,
+        "capacity": 34304.7
+      },
+      {
+        "name": "United Arab Emirates",
+        "iso3": "ARE",
+        "plants": 101,
+        "capacity": 44037.9
+      },
+      {
+        "name": "Indonesia",
+        "iso3": "IDN",
+        "plants": 100,
+        "capacity": 24092.0
+      },
+      {
+        "name": "Argentina",
+        "iso3": "ARG",
+        "plants": 98,
+        "capacity": 22887.2
+      },
+      {
+        "name": "Brazil",
+        "iso3": "BRA",
+        "plants": 93,
+        "capacity": 23161.9
+      },
+      {
+        "name": "India",
+        "iso3": "IND",
+        "plants": 91,
+        "capacity": 27363.2
+      },
+      {
+        "name": "France",
+        "iso3": "FRA",
+        "plants": 85,
+        "capacity": 11367.7
+      },
+      {
+        "name": "Türkiye",
+        "iso3": "TUR",
+        "plants": 83,
+        "capacity": 25583.3
+      },
+      {
+        "name": "Libya",
+        "iso3": "LBY",
+        "plants": 75,
+        "capacity": 14527.0
+      },
+      {
+        "name": "Nigeria",
+        "iso3": "NGA",
+        "plants": 73,
+        "capacity": 10828.0
+      },
+      {
+        "name": "Belarus",
+        "iso3": "BLR",
+        "plants": 66,
+        "capacity": 9173.2
+      },
+      {
+        "name": "Pakistan",
+        "iso3": "PAK",
+        "plants": 63,
+        "capacity": 20773.8
+      },
+      {
+        "name": "Netherlands",
+        "iso3": "NLD",
+        "plants": 62,
+        "capacity": 14040.0
+      },
+      {
+        "name": "Israel",
+        "iso3": "ISR",
+        "plants": 60,
+        "capacity": 13688.0
+      },
+      {
+        "name": "Kuwait",
+        "iso3": "KWT",
+        "plants": 56,
+        "capacity": 19509.5
+      },
+      {
+        "name": "Uzbekistan",
+        "iso3": "UZB",
+        "plants": 55,
+        "capacity": 14491.9
+      },
+      {
+        "name": "Malaysia",
+        "iso3": "MYS",
+        "plants": 44,
+        "capacity": 17197.0
+      },
+      {
+        "name": "Taiwan",
+        "iso3": "TWN",
+        "plants": 44,
+        "capacity": 22473.95
+      },
+      {
+        "name": "Greece",
+        "iso3": "GRC",
+        "plants": 42,
+        "capacity": 8208.6
+      },
+      {
+        "name": "Kazakhstan",
+        "iso3": "KAZ",
+        "plants": 42,
+        "capacity": 4919.81
+      },
+      {
+        "name": "Oman",
+        "iso3": "OMN",
+        "plants": 42,
+        "capacity": 13567.7
+      },
+      {
+        "name": "Turkmenistan",
+        "iso3": "TKM",
+        "plants": 42,
+        "capacity": 7087.0
+      },
+      {
+        "name": "Singapore",
+        "iso3": "SGP",
+        "plants": 41,
+        "capacity": 14046.0
+      },
+      {
+        "name": "Chile",
+        "iso3": "CHL",
+        "plants": 40,
+        "capacity": 6756.4
+      },
+      {
+        "name": "Ireland",
+        "iso3": "IRL",
+        "plants": 39,
+        "capacity": 6097.9
+      },
+      {
+        "name": "Romania",
+        "iso3": "ROU",
+        "plants": 33,
+        "capacity": 3349.8
+      },
+      {
+        "name": "Peru",
+        "iso3": "PER",
+        "plants": 32,
+        "capacity": 7139.0
+      },
+      {
+        "name": "Belgium",
+        "iso3": "BEL",
+        "plants": 28,
+        "capacity": 5778.0
+      },
+      {
+        "name": "Poland",
+        "iso3": "POL",
+        "plants": 28,
+        "capacity": 5203.5
+      },
+      {
+        "name": "Qatar",
+        "iso3": "QAT",
+        "plants": 28,
+        "capacity": 12577.5
+      },
+      {
+        "name": "Syria",
+        "iso3": "SYR",
+        "plants": 28,
+        "capacity": 7384.5
+      },
+      {
+        "name": "Azerbaijan",
+        "iso3": "AZE",
+        "plants": 27,
+        "capacity": 7140.9
+      },
+      {
+        "name": "Puerto Rico",
+        "iso3": "PRI",
+        "plants": 27,
+        "capacity": 5114.0
+      },
+      {
+        "name": "Ukraine",
+        "iso3": "UKR",
+        "plants": 27,
+        "capacity": 3799.1
+      },
+      {
+        "name": "South Africa",
+        "iso3": "ZAF",
+        "plants": 26,
+        "capacity": 3705.3
+      },
+      {
+        "name": "Bahrain",
+        "iso3": "BHR",
+        "plants": 25,
+        "capacity": 9281.9
+      },
+      {
+        "name": "Tunisia",
+        "iso3": "TUN",
+        "plants": 25,
+        "capacity": 5451.0
+      },
+      {
+        "name": "Philippines",
+        "iso3": "PHL",
+        "plants": 24,
+        "capacity": 6654.1
+      },
+      {
+        "name": "Colombia",
+        "iso3": "COL",
+        "plants": 23,
+        "capacity": 4359.0
+      },
+      {
+        "name": "Cyprus",
+        "iso3": "CYP",
+        "plants": 23,
+        "capacity": 1853.0
+      },
+      {
+        "name": "Dominican Republic",
+        "iso3": "DOM",
+        "plants": 23,
+        "capacity": 2993.1
+      },
+      {
+        "name": "Finland",
+        "iso3": "FIN",
+        "plants": 22,
+        "capacity": 2311.0
+      },
+      {
+        "name": "Hong Kong",
+        "iso3": "HKG",
+        "plants": 22,
+        "capacity": 6095.5
+      },
+      {
+        "name": "Hungary",
+        "iso3": "HUN",
+        "plants": 22,
+        "capacity": 2960.0
+      },
+      {
+        "name": "Portugal",
+        "iso3": "PRT",
+        "plants": 22,
+        "capacity": 4548.5
+      },
+      {
+        "name": "Myanmar",
+        "iso3": "MMR",
+        "plants": 21,
+        "capacity": 3037.8
+      },
+      {
+        "name": "Austria",
+        "iso3": "AUT",
+        "plants": 20,
+        "capacity": 4726.0
+      },
+      {
+        "name": "Bolivia",
+        "iso3": "BOL",
+        "plants": 18,
+        "capacity": 2053.2
+      },
+      {
+        "name": "Vietnam",
+        "iso3": "VNM",
+        "plants": 18,
+        "capacity": 9770.0
+      },
+      {
+        "name": "Trinidad and Tobago",
+        "iso3": "TTO",
+        "plants": 17,
+        "capacity": 2056.6
+      },
+      {
+        "name": "Ghana",
+        "iso3": "GHA",
+        "plants": 16,
+        "capacity": 3629.0
+      },
+      {
+        "name": "Jordan",
+        "iso3": "JOR",
+        "plants": 16,
+        "capacity": 4522.8
+      },
+      {
+        "name": "Lebanon",
+        "iso3": "LBN",
+        "plants": 16,
+        "capacity": 2486.0
+      },
+      {
+        "name": "Venezuela",
+        "iso3": "VEN",
+        "plants": 16,
+        "capacity": 2332.6
+      },
+      {
+        "name": "Yemen",
+        "iso3": "YEM",
+        "plants": 16,
+        "capacity": 1478.9
+      },
+      {
+        "name": "Czech Republic",
+        "iso3": "CZE",
+        "plants": 15,
+        "capacity": 1819.0
+      },
+      {
+        "name": "Ecuador",
+        "iso3": "ECU",
+        "plants": 15,
+        "capacity": 1478.4
+      },
+      {
+        "name": "Croatia",
+        "iso3": "HRV",
+        "plants": 13,
+        "capacity": 1420.8
+      },
+      {
+        "name": "Denmark",
+        "iso3": "DNK",
+        "plants": 13,
+        "capacity": 1151.2
+      },
+      {
+        "name": "Sweden",
+        "iso3": "SWE",
+        "plants": 13,
+        "capacity": 1772.0
+      },
+      {
+        "name": "Slovakia",
+        "iso3": "SVK",
+        "plants": 12,
+        "capacity": 1076.0
+      },
+      {
+        "name": "Morocco",
+        "iso3": "MAR",
+        "plants": 11,
+        "capacity": 1901.0
+      },
+      {
+        "name": "New Zealand",
+        "iso3": "NZL",
+        "plants": 11,
+        "capacity": 1423.0
+      },
+      {
+        "name": "Bulgaria",
+        "iso3": "BGR",
+        "plants": 10,
+        "capacity": 761.0
+      },
+      {
+        "name": "Sudan",
+        "iso3": "SDN",
+        "plants": 10,
+        "capacity": 1390.9
+      },
+      {
+        "name": "Uruguay",
+        "iso3": "URY",
+        "plants": 10,
+        "capacity": 1102.2
+      },
+      {
+        "name": "Honduras",
+        "iso3": "HND",
+        "plants": 9,
+        "capacity": 1099.8
+      },
+      {
+        "name": "El Salvador",
+        "iso3": "SLV",
+        "plants": 8,
+        "capacity": 929.5
+      },
+      {
+        "name": "Slovenia",
+        "iso3": "SVN",
+        "plants": 8,
+        "capacity": 535.0
+      },
+      {
+        "name": "Sri Lanka",
+        "iso3": "LKA",
+        "plants": 8,
+        "capacity": 1305.4
+      },
+      {
+        "name": "Côte d'Ivoire",
+        "iso3": "CIV",
+        "plants": 7,
+        "capacity": 1669.0
+      },
+      {
+        "name": "Cuba",
+        "iso3": "CUB",
+        "plants": 7,
+        "capacity": 1179.0
+      },
+      {
+        "name": "Georgia",
+        "iso3": "GEO",
+        "plants": 7,
+        "capacity": 1168.2
+      },
+      {
+        "name": "Jamaica",
+        "iso3": "JAM",
+        "plants": 7,
+        "capacity": 713.8
+      },
+      {
+        "name": "Kenya",
+        "iso3": "KEN",
+        "plants": 7,
+        "capacity": 565.1
+      },
+      {
+        "name": "Moldova",
+        "iso3": "MDA",
+        "plants": 7,
+        "capacity": 1168.0
+      },
+      {
+        "name": "Lithuania",
+        "iso3": "LTU",
+        "plants": 6,
+        "capacity": 1148.0
+      },
+      {
+        "name": "Senegal",
+        "iso3": "SEN",
+        "plants": 6,
+        "capacity": 713.5
+      },
+      {
+        "name": "Mozambique",
+        "iso3": "MOZ",
+        "plants": 5,
+        "capacity": 657.6
+      },
+      {
+        "name": "Nicaragua",
+        "iso3": "NIC",
+        "plants": 5,
+        "capacity": 380.0
+      },
+      {
+        "name": "Armenia",
+        "iso3": "ARM",
+        "plants": 4,
+        "capacity": 1127.0
+      },
+      {
+        "name": "Cambodia",
+        "iso3": "KHM",
+        "plants": 4,
+        "capacity": 800.5
+      },
+      {
+        "name": "Guatemala",
+        "iso3": "GTM",
+        "plants": 4,
+        "capacity": 356.0
+      },
+      {
+        "name": "Latvia",
+        "iso3": "LVA",
+        "plants": 4,
+        "capacity": 1087.0
+      },
+      {
+        "name": "Malta",
+        "iso3": "MLT",
+        "plants": 4,
+        "capacity": 547.8
+      },
+      {
+        "name": "Panama",
+        "iso3": "PAN",
+        "plants": 4,
+        "capacity": 1288.0
+      },
+      {
+        "name": "Congo",
+        "iso3": "COG",
+        "plants": 4,
+        "capacity": 534.0
+      },
+      {
+        "name": "Serbia",
+        "iso3": "SRB",
+        "plants": 4,
+        "capacity": 594.0
+      },
+      {
+        "name": "Angola",
+        "iso3": "AGO",
+        "plants": 3,
+        "capacity": 804.0
+      },
+      {
+        "name": "Bahamas",
+        "iso3": "BHS",
+        "plants": 3,
+        "capacity": 246.3
+      },
+      {
+        "name": "Cameroon",
+        "iso3": "CMR",
+        "plants": 3,
+        "capacity": 364.0
+      },
+      {
+        "name": "Tajikistan",
+        "iso3": "TJK",
+        "plants": 3,
+        "capacity": 206.0
+      },
+      {
+        "name": "Barbados",
+        "iso3": "BRB",
+        "plants": 2,
+        "capacity": 110.0
+      },
+      {
+        "name": "Bermuda",
+        "iso3": "BMU",
+        "plants": 2,
+        "capacity": 114.0
+      },
+      {
+        "name": "Brunei",
+        "iso3": "BRN",
+        "plants": 2,
+        "capacity": 212.0
+      },
+      {
+        "name": "Estonia",
+        "iso3": "EST",
+        "plants": 2,
+        "capacity": 458.1
+      },
+      {
+        "name": "Gabon",
+        "iso3": "GAB",
+        "plants": 2,
+        "capacity": 225.0
+      },
+      {
+        "name": "Macao",
+        "iso3": "MAC",
+        "plants": 2,
+        "capacity": 407.2
+      },
+      {
+        "name": "Madagascar",
+        "iso3": "MDG",
+        "plants": 2,
+        "capacity": 171.0
+      },
+      {
+        "name": "Mali",
+        "iso3": "MLI",
+        "plants": 2,
+        "capacity": 190.0
+      },
+      {
+        "name": "Martinique",
+        "iso3": "MTQ",
+        "plants": 2,
+        "capacity": 279.6
+      },
+      {
+        "name": "New Caledonia",
+        "iso3": "NCL",
+        "plants": 2,
+        "capacity": 253.0
+      },
+      {
+        "name": "Niger",
+        "iso3": "NER",
+        "plants": 2,
+        "capacity": 189.0
+      },
+      {
+        "name": "North Macedonia",
+        "iso3": "MKD",
+        "plants": 2,
+        "capacity": 418.0
+      },
+      {
+        "name": "Switzerland",
+        "iso3": "CHE",
+        "plants": 2,
+        "capacity": 98.8
+      },
+      {
+        "name": "Tanzania",
+        "iso3": "TZA",
+        "plants": 2,
+        "capacity": 340.0
+      },
+      {
+        "name": "Timor-Leste",
+        "iso3": "TLS",
+        "plants": 2,
+        "capacity": 255.0
+      },
+      {
+        "name": "Togo",
+        "iso3": "TGO",
+        "plants": 2,
+        "capacity": 165.0
+      },
+      {
+        "name": "Uganda",
+        "iso3": "UGA",
+        "plants": 2,
+        "capacity": 100.0
+      },
+      {
+        "name": "Afghanistan",
+        "iso3": "AFG",
+        "plants": 1,
+        "capacity": 105.0
+      },
+      {
+        "name": "Aruba",
+        "iso3": "ABW",
+        "plants": 1,
+        "capacity": 102.0
+      },
+      {
+        "name": "Benin",
+        "iso3": "BEN",
+        "plants": 1,
+        "capacity": 127.4
+      },
+      {
+        "name": "Botswana",
+        "iso3": "BWA",
+        "plants": 1,
+        "capacity": 70.0
+      },
+      {
+        "name": "Burkina Faso",
+        "iso3": "BFA",
+        "plants": 1,
+        "capacity": 54.9
+      },
+      {
+        "name": "Central African Republic",
+        "iso3": "CAF",
+        "plants": 1,
+        "capacity": 50.0
+      },
+      {
+        "name": "Costa Rica",
+        "iso3": "CRI",
+        "plants": 1,
+        "capacity": 202.4
+      },
+      {
+        "name": "Djibouti",
+        "iso3": "DJI",
+        "plants": 1,
+        "capacity": 108.0
+      },
+      {
+        "name": "Eritrea",
+        "iso3": "ERI",
+        "plants": 1,
+        "capacity": 88.0
+      },
+      {
+        "name": "Guadeloupe",
+        "iso3": "GLP",
+        "plants": 1,
+        "capacity": 211.2
+      },
+      {
+        "name": "Guam",
+        "iso3": "GUM",
+        "plants": 1,
+        "capacity": 198.0
+      },
+      {
+        "name": "Guinea",
+        "iso3": "GIN",
+        "plants": 1,
+        "capacity": 50.0
+      },
+      {
+        "name": "Guyana",
+        "iso3": "GUY",
+        "plants": 1,
+        "capacity": 72.0
+      },
+      {
+        "name": "Isle of Man",
+        "iso3": "IMN",
+        "plants": 1,
+        "capacity": 87.0
+      },
+      {
+        "name": "Maldives",
+        "iso3": "MDV",
+        "plants": 1,
+        "capacity": 80.0
+      },
+      {
+        "name": "Mauritania",
+        "iso3": "MRT",
+        "plants": 1,
+        "capacity": 180.0
+      },
+      {
+        "name": "Norway",
+        "iso3": "NOR",
+        "plants": 1,
+        "capacity": 294.0
+      },
+      {
+        "name": "Palestine",
+        "iso3": "PSE",
+        "plants": 1,
+        "capacity": 140.0
+      },
+      {
+        "name": "Papua New Guinea",
+        "iso3": "PNG",
+        "plants": 1,
+        "capacity": 58.0
+      },
+      {
+        "name": "Réunion",
+        "iso3": "REU",
+        "plants": 1,
+        "capacity": 219.6
+      },
+      {
+        "name": "Seychelles",
+        "iso3": "SYC",
+        "plants": 1,
+        "capacity": 58.0
+      },
+      {
+        "name": "Sierra Leone",
+        "iso3": "SLE",
+        "plants": 1,
+        "capacity": 162.0
+      },
+      {
+        "name": "South Sudan",
+        "iso3": "SSD",
+        "plants": 1,
+        "capacity": 85.0
+      },
+      {
+        "name": "Suriname",
+        "iso3": "SUR",
+        "plants": 1,
+        "capacity": 63.0
+      },
+      {
+        "name": "Western Sahara",
+        "iso3": "ESH",
+        "plants": 1,
+        "capacity": 72.0
+      },
+      {
+        "name": "Zambia",
+        "iso3": "ZMB",
+        "plants": 1,
+        "capacity": 105.0
+      }
+    ]
+  },
+  "LNG Export": {
+    "unit": "mtpa",
+    "total_plants": 127,
+    "total_capacity": 495.78,
+    "n_countries": 25,
+    "countries": [
+      {
+        "name": "United States",
+        "iso3": "USA",
+        "plants": 30,
+        "capacity": 102.33
+      },
+      {
+        "name": "Australia",
+        "iso3": "AUS",
+        "plants": 19,
+        "capacity": 81.8
+      },
+      {
+        "name": "Russia",
+        "iso3": "RUS",
+        "plants": 11,
+        "capacity": 36.6
+      },
+      {
+        "name": "Malaysia",
+        "iso3": "MYS",
+        "plants": 8,
+        "capacity": 31.5
+      },
+      {
+        "name": "Qatar",
+        "iso3": "QAT",
+        "plants": 7,
+        "capacity": 77.1
+      },
+      {
+        "name": "Indonesia",
+        "iso3": "IDN",
+        "plants": 6,
+        "capacity": 19.15
+      },
+      {
+        "name": "Nigeria",
+        "iso3": "NGA",
+        "plants": 6,
+        "capacity": 22.2
+      },
+      {
+        "name": "Norway",
+        "iso3": "NOR",
+        "plants": 5,
+        "capacity": 4.67
+      },
+      {
+        "name": "Algeria",
+        "iso3": "DZA",
+        "plants": 4,
+        "capacity": 25.3
+      },
+      {
+        "name": "Cameroon",
+        "iso3": "CMR",
+        "plants": 4,
+        "capacity": 2.4
+      },
+      {
+        "name": "Oman",
+        "iso3": "OMN",
+        "plants": 4,
+        "capacity": 11.4
+      },
+      {
+        "name": "Trinidad and Tobago",
+        "iso3": "TTO",
+        "plants": 3,
+        "capacity": 12.0
+      },
+      {
+        "name": "Egypt",
+        "iso3": "EGY",
+        "plants": 3,
+        "capacity": 12.2
+      },
+      {
+        "name": "United Arab Emirates",
+        "iso3": "ARE",
+        "plants": 3,
+        "capacity": 6.0
+      },
+      {
+        "name": "Canada",
+        "iso3": "CAN",
+        "plants": 3,
+        "capacity": 14.28
+      },
+      {
+        "name": "Papua New Guinea",
+        "iso3": "PNG",
+        "plants": 2,
+        "capacity": 8.3
+      },
+      {
+        "name": "Angola",
+        "iso3": "AGO",
+        "plants": 1,
+        "capacity": 5.2
+      },
+      {
+        "name": "Brunei",
+        "iso3": "BRN",
+        "plants": 1,
+        "capacity": 7.2
+      },
+      {
+        "name": "Congo",
+        "iso3": "COG",
+        "plants": 1,
+        "capacity": 0.6
+      },
+      {
+        "name": "Mozambique",
+        "iso3": "MOZ",
+        "plants": 1,
+        "capacity": 3.4
+      },
+      {
+        "name": "Mauritania",
+        "iso3": "MRT",
+        "plants": 1,
+        "capacity": 2.4
+      },
+      {
+        "name": "Turkmenistan",
+        "iso3": "TKM",
+        "plants": 1,
+        "capacity": 0.2
+      },
+      {
+        "name": "Mexico",
+        "iso3": "MEX",
+        "plants": 1,
+        "capacity": 1.4
+      },
+      {
+        "name": "Peru",
+        "iso3": "PER",
+        "plants": 1,
+        "capacity": 4.45
+      },
+      {
+        "name": "Equatorial Guinea",
+        "iso3": "GNQ",
+        "plants": 1,
+        "capacity": 3.7
+      }
+    ]
+  },
+  "LNG Import": {
+    "unit": "mtpa",
+    "total_plants": 247,
+    "total_capacity": 1190.28,
+    "n_countries": 49,
+    "countries": [
+      {
+        "name": "China",
+        "iso3": "CHN",
+        "plants": 54,
+        "capacity": 156.51
+      },
+      {
+        "name": "Japan",
+        "iso3": "JPN",
+        "plants": 46,
+        "capacity": 242.15
+      },
+      {
+        "name": "India",
+        "iso3": "IND",
+        "plants": 10,
+        "capacity": 52.7
+      },
+      {
+        "name": "South Korea",
+        "iso3": "KOR",
+        "plants": 9,
+        "capacity": 155.0
+      },
+      {
+        "name": "United States",
+        "iso3": "USA",
+        "plants": 8,
+        "capacity": 74.3
+      },
+      {
+        "name": "Taiwan",
+        "iso3": "TWN",
+        "plants": 8,
+        "capacity": 21.5
+      },
+      {
+        "name": "Italy",
+        "iso3": "ITA",
+        "plants": 7,
+        "capacity": 17.8
+      },
+      {
+        "name": "Brazil",
+        "iso3": "BRA",
+        "plants": 7,
+        "capacity": 42.09
+      },
+      {
+        "name": "Spain",
+        "iso3": "ESP",
+        "plants": 7,
+        "capacity": 49.98
+      },
+      {
+        "name": "France",
+        "iso3": "FRA",
+        "plants": 7,
+        "capacity": 30.42
+      },
+      {
+        "name": "Indonesia",
+        "iso3": "IDN",
+        "plants": 5,
+        "capacity": 11.45
+      },
+      {
+        "name": "Türkiye",
+        "iso3": "TUR",
+        "plants": 5,
+        "capacity": 33.5
+      },
+      {
+        "name": "United Kingdom",
+        "iso3": "GBR",
+        "plants": 5,
+        "capacity": 35.72
+      },
+      {
+        "name": "Mexico",
+        "iso3": "MEX",
+        "plants": 4,
+        "capacity": 17.9
+      },
+      {
+        "name": "Germany",
+        "iso3": "DEU",
+        "plants": 4,
+        "capacity": 22.6
+      },
+      {
+        "name": "Finland",
+        "iso3": "FIN",
+        "plants": 4,
+        "capacity": 4.34
+      },
+      {
+        "name": "Belgium",
+        "iso3": "BEL",
+        "plants": 4,
+        "capacity": 12.3
+      },
+      {
+        "name": "Egypt",
+        "iso3": "EGY",
+        "plants": 3,
+        "capacity": 13.51
+      },
+      {
+        "name": "Thailand",
+        "iso3": "THA",
+        "plants": 3,
+        "capacity": 19.0
+      },
+      {
+        "name": "Singapore",
+        "iso3": "SGP",
+        "plants": 3,
+        "capacity": 11.0
+      },
+      {
+        "name": "Poland",
+        "iso3": "POL",
+        "plants": 3,
+        "capacity": 6.1
+      },
+      {
+        "name": "Greece",
+        "iso3": "GRC",
+        "plants": 2,
+        "capacity": 9.14
+      },
+      {
+        "name": "Sweden",
+        "iso3": "SWE",
+        "plants": 2,
+        "capacity": 0.6
+      },
+      {
+        "name": "Vietnam",
+        "iso3": "VNM",
+        "plants": 2,
+        "capacity": 4.0
+      },
+      {
+        "name": "Netherlands",
+        "iso3": "NLD",
+        "plants": 2,
+        "capacity": 17.64
+      },
+      {
+        "name": "Pakistan",
+        "iso3": "PAK",
+        "plants": 2,
+        "capacity": 9.8
+      },
+      {
+        "name": "Philippines",
+        "iso3": "PHL",
+        "plants": 2,
+        "capacity": 10.3
+      },
+      {
+        "name": "Norway",
+        "iso3": "NOR",
+        "plants": 2,
+        "capacity": 0.5
+      },
+      {
+        "name": "United Arab Emirates",
+        "iso3": "ARE",
+        "plants": 2,
+        "capacity": 9.8
+      },
+      {
+        "name": "Croatia",
+        "iso3": "HRV",
+        "plants": 2,
+        "capacity": 2.13
+      },
+      {
+        "name": "Chile",
+        "iso3": "CHL",
+        "plants": 2,
+        "capacity": 5.5
+      },
+      {
+        "name": "Malaysia",
+        "iso3": "MYS",
+        "plants": 2,
+        "capacity": 7.3
+      },
+      {
+        "name": "Bangladesh",
+        "iso3": "BGD",
+        "plants": 2,
+        "capacity": 8.3
+      },
+      {
+        "name": "Jamaica",
+        "iso3": "JAM",
+        "plants": 2,
+        "capacity": 4.1
+      },
+      {
+        "name": "El Salvador",
+        "iso3": "SLV",
+        "plants": 1,
+        "capacity": 2.15
+      },
+      {
+        "name": "Kuwait",
+        "iso3": "KWT",
+        "plants": 1,
+        "capacity": 22.0
+      },
+      {
+        "name": "Dominican Republic",
+        "iso3": "DOM",
+        "plants": 1,
+        "capacity": 1.9
+      },
+      {
+        "name": "Jordan",
+        "iso3": "JOR",
+        "plants": 1,
+        "capacity": 3.8
+      },
+      {
+        "name": "Bahrain",
+        "iso3": "BHR",
+        "plants": 1,
+        "capacity": 6.0
+      },
+      {
+        "name": "Colombia",
+        "iso3": "COL",
+        "plants": 1,
+        "capacity": 3.45
+      },
+      {
+        "name": "Panama",
+        "iso3": "PAN",
+        "plants": 1,
+        "capacity": 1.5
+      },
+      {
+        "name": "Malta",
+        "iso3": "MLT",
+        "plants": 1,
+        "capacity": 0.5
+      },
+      {
+        "name": "Argentina",
+        "iso3": "ARG",
+        "plants": 1,
+        "capacity": 6.1
+      },
+      {
+        "name": "Gibraltar",
+        "iso3": "GIB",
+        "plants": 1,
+        "capacity": 0.1
+      },
+      {
+        "name": "Hong Kong",
+        "iso3": "HKG",
+        "plants": 1,
+        "capacity": 6.1
+      },
+      {
+        "name": "Lithuania",
+        "iso3": "LTU",
+        "plants": 1,
+        "capacity": 2.9
+      },
+      {
+        "name": "Canada",
+        "iso3": "CAN",
+        "plants": 1,
+        "capacity": 7.5
+      },
+      {
+        "name": "Portugal",
+        "iso3": "PRT",
+        "plants": 1,
+        "capacity": 5.6
+      },
+      {
+        "name": "Ghana",
+        "iso3": "GHA",
+        "plants": 1,
+        "capacity": 1.7
+      }
+    ]
+  },
+  "Steel": {
+    "unit": "ttpa",
+    "total_plants": 1072,
+    "total_capacity": 1394767.0,
+    "n_countries": 85,
+    "countries": [
+      {
+        "name": "China",
+        "iso3": "CHN",
+        "plants": 374,
+        "capacity": 410821.0
+      },
+      {
+        "name": "India",
+        "iso3": "IND",
+        "plants": 92,
+        "capacity": 421425.0
+      },
+      {
+        "name": "United States",
+        "iso3": "USA",
+        "plants": 80,
+        "capacity": 18377.0
+      },
+      {
+        "name": "Iran",
+        "iso3": "IRN",
+        "plants": 41,
+        "capacity": 75085.0
+      },
+      {
+        "name": "Japan",
+        "iso3": "JPN",
+        "plants": 38,
+        "capacity": 37445.0
+      },
+      {
+        "name": "Russia",
+        "iso3": "RUS",
+        "plants": 30,
+        "capacity": 133948.0
+      },
+      {
+        "name": "Türkiye",
+        "iso3": "TUR",
+        "plants": 29,
+        "capacity": 5720.0
+      },
+      {
+        "name": "Italy",
+        "iso3": "ITA",
+        "plants": 24,
+        "capacity": 0.0
+      },
+      {
+        "name": "Brazil",
+        "iso3": "BRA",
+        "plants": 24,
+        "capacity": 49337.0
+      },
+      {
+        "name": "Vietnam",
+        "iso3": "VNM",
+        "plants": 24,
+        "capacity": 18211.0
+      },
+      {
+        "name": "Germany",
+        "iso3": "DEU",
+        "plants": 19,
+        "capacity": 28580.0
+      },
+      {
+        "name": "Spain",
+        "iso3": "ESP",
+        "plants": 16,
+        "capacity": 0.0
+      },
+      {
+        "name": "South Korea",
+        "iso3": "KOR",
+        "plants": 15,
+        "capacity": 13230.0
+      },
+      {
+        "name": "Mexico",
+        "iso3": "MEX",
+        "plants": 14,
+        "capacity": 1300.0
+      },
+      {
+        "name": "Thailand",
+        "iso3": "THA",
+        "plants": 12,
+        "capacity": 0.0
+      },
+      {
+        "name": "Malaysia",
+        "iso3": "MYS",
+        "plants": 11,
+        "capacity": 2620.0
+      },
+      {
+        "name": "France",
+        "iso3": "FRA",
+        "plants": 11,
+        "capacity": 19430.0
+      },
+      {
+        "name": "Taiwan",
+        "iso3": "TWN",
+        "plants": 11,
+        "capacity": 8373.0
+      },
+      {
+        "name": "Egypt",
+        "iso3": "EGY",
+        "plants": 10,
+        "capacity": 5250.0
+      },
+      {
+        "name": "Australia",
+        "iso3": "AUS",
+        "plants": 10,
+        "capacity": 30700.0
+      },
+      {
+        "name": "Saudi Arabia",
+        "iso3": "SAU",
+        "plants": 8,
+        "capacity": 2500.0
+      },
+      {
+        "name": "Ukraine",
+        "iso3": "UKR",
+        "plants": 8,
+        "capacity": 23664.0
+      },
+      {
+        "name": "Canada",
+        "iso3": "CAN",
+        "plants": 8,
+        "capacity": 650.0
+      },
+      {
+        "name": "Indonesia",
+        "iso3": "IDN",
+        "plants": 8,
+        "capacity": 1320.0
+      },
+      {
+        "name": "Philippines",
+        "iso3": "PHL",
+        "plants": 8,
+        "capacity": 4080.0
+      },
+      {
+        "name": "Bangladesh",
+        "iso3": "BGD",
+        "plants": 7,
+        "capacity": 0.0
+      },
+      {
+        "name": "Poland",
+        "iso3": "POL",
+        "plants": 7,
+        "capacity": 0.0
+      },
+      {
+        "name": "Oman",
+        "iso3": "OMN",
+        "plants": 7,
+        "capacity": 0.0
+      },
+      {
+        "name": "Venezuela",
+        "iso3": "VEN",
+        "plants": 6,
+        "capacity": 1825.0
+      },
+      {
+        "name": "Sweden",
+        "iso3": "SWE",
+        "plants": 6,
+        "capacity": 0.0
+      },
+      {
+        "name": "Romania",
+        "iso3": "ROU",
+        "plants": 5,
+        "capacity": 0.0
+      },
+      {
+        "name": "Pakistan",
+        "iso3": "PAK",
+        "plants": 5,
+        "capacity": 0.0
+      },
+      {
+        "name": "Kazakhstan",
+        "iso3": "KAZ",
+        "plants": 5,
+        "capacity": 8746.0
+      },
+      {
+        "name": "Finland",
+        "iso3": "FIN",
+        "plants": 5,
+        "capacity": 0.0
+      },
+      {
+        "name": "Algeria",
+        "iso3": "DZA",
+        "plants": 4,
+        "capacity": 9200.0
+      },
+      {
+        "name": "Belgium",
+        "iso3": "BEL",
+        "plants": 4,
+        "capacity": 8135.0
+      },
+      {
+        "name": "Argentina",
+        "iso3": "ARG",
+        "plants": 4,
+        "capacity": 2520.0
+      },
+      {
+        "name": "Morocco",
+        "iso3": "MAR",
+        "plants": 4,
+        "capacity": 0.0
+      },
+      {
+        "name": "United Kingdom",
+        "iso3": "GBR",
+        "plants": 4,
+        "capacity": 0.0
+      },
+      {
+        "name": "North Korea",
+        "iso3": "PRK",
+        "plants": 4,
+        "capacity": 0.0
+      },
+      {
+        "name": "Angola",
+        "iso3": "AGO",
+        "plants": 3,
+        "capacity": 4100.0
+      },
+      {
+        "name": "South Africa",
+        "iso3": "ZAF",
+        "plants": 3,
+        "capacity": 4520.0
+      },
+      {
+        "name": "Nigeria",
+        "iso3": "NGA",
+        "plants": 3,
+        "capacity": 5400.0
+      },
+      {
+        "name": "Iraq",
+        "iso3": "IRQ",
+        "plants": 3,
+        "capacity": 0.0
+      },
+      {
+        "name": "Syria",
+        "iso3": "SYR",
+        "plants": 3,
+        "capacity": 300.0
+      },
+      {
+        "name": "Greece",
+        "iso3": "GRC",
+        "plants": 3,
+        "capacity": 0.0
+      },
+      {
+        "name": "Uzbekistan",
+        "iso3": "UZB",
+        "plants": 3,
+        "capacity": 5000.0
+      },
+      {
+        "name": "Namibia",
+        "iso3": "NAM",
+        "plants": 2,
+        "capacity": 0.0
+      },
+      {
+        "name": "Peru",
+        "iso3": "PER",
+        "plants": 2,
+        "capacity": 0.0
+      },
+      {
+        "name": "United Arab Emirates",
+        "iso3": "ARE",
+        "plants": 2,
+        "capacity": 0.0
+      },
+      {
+        "name": "Luxembourg",
+        "iso3": "LUX",
+        "plants": 2,
+        "capacity": 0.0
+      },
+      {
+        "name": "Azerbaijan",
+        "iso3": "AZE",
+        "plants": 2,
+        "capacity": 0.0
+      },
+      {
+        "name": "Zimbabwe",
+        "iso3": "ZWE",
+        "plants": 2,
+        "capacity": 1200.0
+      },
+      {
+        "name": "Uganda",
+        "iso3": "UGA",
+        "plants": 2,
+        "capacity": 0.0
+      },
+      {
+        "name": "Serbia",
+        "iso3": "SRB",
+        "plants": 2,
+        "capacity": 0.0
+      },
+      {
+        "name": "Portugal",
+        "iso3": "PRT",
+        "plants": 2,
+        "capacity": 0.0
+      },
+      {
+        "name": "Switzerland",
+        "iso3": "CHE",
+        "plants": 2,
+        "capacity": 0.0
+      },
+      {
+        "name": "Austria",
+        "iso3": "AUT",
+        "plants": 2,
+        "capacity": 1700.0
+      },
+      {
+        "name": "Guatemala",
+        "iso3": "GTM",
+        "plants": 1,
+        "capacity": 0.0
+      },
+      {
+        "name": "Chile",
+        "iso3": "CHL",
+        "plants": 1,
+        "capacity": 0.0
+      },
+      {
+        "name": "New Zealand",
+        "iso3": "NZL",
+        "plants": 1,
+        "capacity": 0.0
+      },
+      {
+        "name": "Belarus",
+        "iso3": "BLR",
+        "plants": 1,
+        "capacity": 0.0
+      },
+      {
+        "name": "Kenya",
+        "iso3": "KEN",
+        "plants": 1,
+        "capacity": 0.0
+      },
+      {
+        "name": "Ethiopia",
+        "iso3": "ETH",
+        "plants": 1,
+        "capacity": 0.0
+      },
+      {
+        "name": "Tunisia",
+        "iso3": "TUN",
+        "plants": 1,
+        "capacity": 0.0
+      },
+      {
+        "name": "Bolivia",
+        "iso3": "BOL",
+        "plants": 1,
+        "capacity": 400.0
+      },
+      {
+        "name": "Qatar",
+        "iso3": "QAT",
+        "plants": 1,
+        "capacity": 0.0
+      },
+      {
+        "name": "Moldova",
+        "iso3": "MDA",
+        "plants": 1,
+        "capacity": 0.0
+      },
+      {
+        "name": "Albania",
+        "iso3": "ALB",
+        "plants": 1,
+        "capacity": 0.0
+      },
+      {
+        "name": "Libya",
+        "iso3": "LBY",
+        "plants": 1,
+        "capacity": 0.0
+      },
+      {
+        "name": "North Macedonia",
+        "iso3": "MKD",
+        "plants": 1,
+        "capacity": 0.0
+      },
+      {
+        "name": "Trinidad and Tobago",
+        "iso3": "TTO",
+        "plants": 1,
+        "capacity": 0.0
+      },
+      {
+        "name": "Bosnia and Herzegovina",
+        "iso3": "BIH",
+        "plants": 1,
+        "capacity": 1875.0
+      },
+      {
+        "name": "Ghana",
+        "iso3": "GHA",
+        "plants": 1,
+        "capacity": 0.0
+      },
+      {
+        "name": "Norway",
+        "iso3": "NOR",
+        "plants": 1,
+        "capacity": 0.0
+      },
+      {
+        "name": "Hong Kong",
+        "iso3": "HKG",
+        "plants": 1,
+        "capacity": 0.0
+      },
+      {
+        "name": "Slovenia",
+        "iso3": "SVN",
+        "plants": 1,
+        "capacity": 0.0
+      },
+      {
+        "name": "Bulgaria",
+        "iso3": "BGR",
+        "plants": 1,
+        "capacity": 0.0
+      },
+      {
+        "name": "Bahrain",
+        "iso3": "BHR",
+        "plants": 1,
+        "capacity": 12000.0
+      },
+      {
+        "name": "Netherlands",
+        "iso3": "NLD",
+        "plants": 1,
+        "capacity": 11400.0
+      },
+      {
+        "name": "Singapore",
+        "iso3": "SGP",
+        "plants": 1,
+        "capacity": 0.0
+      },
+      {
+        "name": "Mozambique",
+        "iso3": "MOZ",
+        "plants": 1,
+        "capacity": 3680.0
+      },
+      {
+        "name": "Czech Republic",
+        "iso3": "CZE",
+        "plants": 1,
+        "capacity": 700.0
+      },
+      {
+        "name": "Slovakia",
+        "iso3": "SVK",
+        "plants": 1,
+        "capacity": 0.0
+      },
+      {
+        "name": "Kuwait",
+        "iso3": "KWT",
+        "plants": 1,
+        "capacity": 0.0
+      }
+    ]
+  },
+  "Ethylene": {
+    "unit": "Kt/yr",
+    "total_plants": 292,
+    "total_capacity": 231547.0,
+    "n_countries": 55,
+    "countries": [
+      {
+        "name": "United States",
+        "iso3": "USA",
+        "plants": 49,
+        "capacity": 47270.0
+      },
+      {
+        "name": "China",
+        "iso3": "CHN",
+        "plants": 48,
+        "capacity": 49065.0
+      },
+      {
+        "name": "Iran",
+        "iso3": "IRN",
+        "plants": 14,
+        "capacity": 11285.0
+      },
+      {
+        "name": "South Korea",
+        "iso3": "KOR",
+        "plants": 14,
+        "capacity": 12932.0
+      },
+      {
+        "name": "Germany",
+        "iso3": "DEU",
+        "plants": 13,
+        "capacity": 5719.0
+      },
+      {
+        "name": "Japan",
+        "iso3": "JPN",
+        "plants": 13,
+        "capacity": 7349.0
+      },
+      {
+        "name": "India",
+        "iso3": "IND",
+        "plants": 12,
+        "capacity": 9255.0
+      },
+      {
+        "name": "Russia",
+        "iso3": "RUS",
+        "plants": 11,
+        "capacity": 5424.0
+      },
+      {
+        "name": "Saudi Arabia",
+        "iso3": "SAU",
+        "plants": 11,
+        "capacity": 18100.0
+      },
+      {
+        "name": "Thailand",
+        "iso3": "THA",
+        "plants": 8,
+        "capacity": 4936.0
+      },
+      {
+        "name": "France",
+        "iso3": "FRA",
+        "plants": 6,
+        "capacity": 2745.0
+      },
+      {
+        "name": "Netherlands",
+        "iso3": "NLD",
+        "plants": 6,
+        "capacity": 4645.0
+      },
+      {
+        "name": "Argentina",
+        "iso3": "ARG",
+        "plants": 5,
+        "capacity": 839.0
+      },
+      {
+        "name": "Brazil",
+        "iso3": "BRA",
+        "plants": 5,
+        "capacity": 3952.0
+      },
+      {
+        "name": "Taiwan",
+        "iso3": "TWN",
+        "plants": 5,
+        "capacity": 4030.0
+      },
+      {
+        "name": "Canada",
+        "iso3": "CAN",
+        "plants": 4,
+        "capacity": 5374.0
+      },
+      {
+        "name": "Spain",
+        "iso3": "ESP",
+        "plants": 4,
+        "capacity": 2129.0
+      },
+      {
+        "name": "United Kingdom",
+        "iso3": "GBR",
+        "plants": 4,
+        "capacity": 2412.0
+      },
+      {
+        "name": "Malaysia",
+        "iso3": "MYS",
+        "plants": 4,
+        "capacity": 2507.0
+      },
+      {
+        "name": "Singapore",
+        "iso3": "SGP",
+        "plants": 4,
+        "capacity": 5261.0
+      },
+      {
+        "name": "United Arab Emirates",
+        "iso3": "ARE",
+        "plants": 3,
+        "capacity": 3600.0
+      },
+      {
+        "name": "Australia",
+        "iso3": "AUS",
+        "plants": 3,
+        "capacity": 487.0
+      },
+      {
+        "name": "Belgium",
+        "iso3": "BEL",
+        "plants": 3,
+        "capacity": 2240.0
+      },
+      {
+        "name": "Italy",
+        "iso3": "ITA",
+        "plants": 3,
+        "capacity": 1460.0
+      },
+      {
+        "name": "Mexico",
+        "iso3": "MEX",
+        "plants": 3,
+        "capacity": 2350.0
+      },
+      {
+        "name": "Bulgaria",
+        "iso3": "BGR",
+        "plants": 2,
+        "capacity": 650.0
+      },
+      {
+        "name": "Algeria",
+        "iso3": "DZA",
+        "plants": 2,
+        "capacity": 240.0
+      },
+      {
+        "name": "Egypt",
+        "iso3": "EGY",
+        "plants": 2,
+        "capacity": 760.0
+      },
+      {
+        "name": "Hungary",
+        "iso3": "HUN",
+        "plants": 2,
+        "capacity": 660.0
+      },
+      {
+        "name": "Kuwait",
+        "iso3": "KWT",
+        "plants": 2,
+        "capacity": 1700.0
+      },
+      {
+        "name": "Qatar",
+        "iso3": "QAT",
+        "plants": 2,
+        "capacity": 2140.0
+      },
+      {
+        "name": "Uzbekistan",
+        "iso3": "UZB",
+        "plants": 2,
+        "capacity": 547.0
+      },
+      {
+        "name": "Austria",
+        "iso3": "AUT",
+        "plants": 1,
+        "capacity": 500.0
+      },
+      {
+        "name": "Azerbaijan",
+        "iso3": "AZE",
+        "plants": 1,
+        "capacity": 192.0
+      },
+      {
+        "name": "Belarus",
+        "iso3": "BLR",
+        "plants": 1,
+        "capacity": 200.0
+      },
+      {
+        "name": "Switzerland",
+        "iso3": "CHE",
+        "plants": 1,
+        "capacity": 25.0
+      },
+      {
+        "name": "Colombia",
+        "iso3": "COL",
+        "plants": 1,
+        "capacity": 100.0
+      },
+      {
+        "name": "Czech Republic",
+        "iso3": "CZE",
+        "plants": 1,
+        "capacity": 544.0
+      },
+      {
+        "name": "Finland",
+        "iso3": "FIN",
+        "plants": 1,
+        "capacity": 420.0
+      },
+      {
+        "name": "Indonesia",
+        "iso3": "IDN",
+        "plants": 1,
+        "capacity": 860.0
+      },
+      {
+        "name": "Israel",
+        "iso3": "ISR",
+        "plants": 1,
+        "capacity": 240.0
+      },
+      {
+        "name": "Libya",
+        "iso3": "LBY",
+        "plants": 1,
+        "capacity": 330.0
+      },
+      {
+        "name": "Nigeria",
+        "iso3": "NGA",
+        "plants": 1,
+        "capacity": 360.0
+      },
+      {
+        "name": "Norway",
+        "iso3": "NOR",
+        "plants": 1,
+        "capacity": 680.0
+      },
+      {
+        "name": "Poland",
+        "iso3": "POL",
+        "plants": 1,
+        "capacity": 700.0
+      },
+      {
+        "name": "Portugal",
+        "iso3": "PRT",
+        "plants": 1,
+        "capacity": 410.0
+      },
+      {
+        "name": "Serbia",
+        "iso3": "SRB",
+        "plants": 1,
+        "capacity": 200.0
+      },
+      {
+        "name": "Slovakia",
+        "iso3": "SVK",
+        "plants": 1,
+        "capacity": 220.0
+      },
+      {
+        "name": "Sweden",
+        "iso3": "SWE",
+        "plants": 1,
+        "capacity": 625.0
+      },
+      {
+        "name": "Turkmenistan",
+        "iso3": "TKM",
+        "plants": 1,
+        "capacity": 400.0
+      },
+      {
+        "name": "Turkey",
+        "iso3": "TUR",
+        "plants": 1,
+        "capacity": 588.0
+      },
+      {
+        "name": "Ukraine",
+        "iso3": "UKR",
+        "plants": 1,
+        "capacity": 250.0
+      },
+      {
+        "name": "Venezuela",
+        "iso3": "VEN",
+        "plants": 1,
+        "capacity": 600.0
+      },
+      {
+        "name": "Vietnam",
+        "iso3": "VNM",
+        "plants": 1,
+        "capacity": 950.0
+      },
+      {
+        "name": "South Africa",
+        "iso3": "ZAF",
+        "plants": 1,
+        "capacity": 90.0
+      }
+    ]
+  },
+  "Data Centers": {
+    "unit": "kW",
+    "total_plants": 2973,
+    "total_capacity": 80011268.0,
+    "n_countries": 64,
+    "countries": [
+      {
+        "name": "United States",
+        "iso3": "USA",
+        "plants": 1054,
+        "capacity": 39262693.0
+      },
+      {
+        "name": "China",
+        "iso3": "CHN",
+        "plants": 457,
+        "capacity": 10637225.0
+      },
+      {
+        "name": "United Kingdom",
+        "iso3": "GBR",
+        "plants": 149,
+        "capacity": 2385615.0
+      },
+      {
+        "name": "Germany",
+        "iso3": "DEU",
+        "plants": 120,
+        "capacity": 2055545.0
+      },
+      {
+        "name": "India",
+        "iso3": "IND",
+        "plants": 102,
+        "capacity": 2930600.0
+      },
+      {
+        "name": "Japan",
+        "iso3": "JPN",
+        "plants": 93,
+        "capacity": 1678700.0
+      },
+      {
+        "name": "Australia",
+        "iso3": "AUS",
+        "plants": 91,
+        "capacity": 1201130.0
+      },
+      {
+        "name": "Brazil",
+        "iso3": "BRA",
+        "plants": 75,
+        "capacity": 1392300.0
+      },
+      {
+        "name": "France",
+        "iso3": "FRA",
+        "plants": 64,
+        "capacity": 1026890.0
+      },
+      {
+        "name": "Ireland",
+        "iso3": "IRL",
+        "plants": 64,
+        "capacity": 2058115.0
+      },
+      {
+        "name": "Netherlands",
+        "iso3": "NLD",
+        "plants": 58,
+        "capacity": 1232500.0
+      },
+      {
+        "name": "Canada",
+        "iso3": "CAN",
+        "plants": 57,
+        "capacity": 971700.0
+      },
+      {
+        "name": "Singapore",
+        "iso3": "SGP",
+        "plants": 42,
+        "capacity": 930800.0
+      },
+      {
+        "name": "Malaysia",
+        "iso3": "MYS",
+        "plants": 41,
+        "capacity": 1019400.0
+      },
+      {
+        "name": "Indonesia",
+        "iso3": "IDN",
+        "plants": 37,
+        "capacity": 939100.0
+      },
+      {
+        "name": "South Korea",
+        "iso3": "KOR",
+        "plants": 36,
+        "capacity": 367100.0
+      },
+      {
+        "name": "Italy",
+        "iso3": "ITA",
+        "plants": 31,
+        "capacity": 821400.0
+      },
+      {
+        "name": "Spain",
+        "iso3": "ESP",
+        "plants": 29,
+        "capacity": 627400.0
+      },
+      {
+        "name": "Poland",
+        "iso3": "POL",
+        "plants": 28,
+        "capacity": 405590.0
+      },
+      {
+        "name": "Sweden",
+        "iso3": "SWE",
+        "plants": 25,
+        "capacity": 784500.0
+      },
+      {
+        "name": "Switzerland",
+        "iso3": "CHE",
+        "plants": 23,
+        "capacity": 353860.0
+      },
+      {
+        "name": "Chile",
+        "iso3": "CHL",
+        "plants": 22,
+        "capacity": 746500.0
+      },
+      {
+        "name": "South Africa",
+        "iso3": "ZAF",
+        "plants": 22,
+        "capacity": 496600.0
+      },
+      {
+        "name": "Mexico",
+        "iso3": "MEX",
+        "plants": 21,
+        "capacity": 722300.0
+      },
+      {
+        "name": "Finland",
+        "iso3": "FIN",
+        "plants": 19,
+        "capacity": 417055.0
+      },
+      {
+        "name": "United Arab Emirates",
+        "iso3": "ARE",
+        "plants": 18,
+        "capacity": 270360.0
+      },
+      {
+        "name": "Norway",
+        "iso3": "NOR",
+        "plants": 17,
+        "capacity": 289700.0
+      },
+      {
+        "name": "Taiwan",
+        "iso3": "TWN",
+        "plants": 16,
+        "capacity": 567700.0
+      },
+      {
+        "name": "Denmark",
+        "iso3": "DNK",
+        "plants": 16,
+        "capacity": 784300.0
+      },
+      {
+        "name": "Belgium",
+        "iso3": "BEL",
+        "plants": 16,
+        "capacity": 659000.0
+      },
+      {
+        "name": "Israel",
+        "iso3": "ISR",
+        "plants": 14,
+        "capacity": 297400.0
+      },
+      {
+        "name": "Thailand",
+        "iso3": "THA",
+        "plants": 12,
+        "capacity": 235800.0
+      },
+      {
+        "name": "Philippines",
+        "iso3": "PHL",
+        "plants": 7,
+        "capacity": 115400.0
+      },
+      {
+        "name": "Colombia",
+        "iso3": "COL",
+        "plants": 7,
+        "capacity": 65200.0
+      },
+      {
+        "name": "Greece",
+        "iso3": "GRC",
+        "plants": 7,
+        "capacity": 188300.0
+      },
+      {
+        "name": "Kenya",
+        "iso3": "KEN",
+        "plants": 7,
+        "capacity": 41500.0
+      },
+      {
+        "name": "Saudi Arabia",
+        "iso3": "SAU",
+        "plants": 7,
+        "capacity": 169200.0
+      },
+      {
+        "name": "Iceland",
+        "iso3": "ISL",
+        "plants": 6,
+        "capacity": 64400.0
+      },
+      {
+        "name": "Qatar",
+        "iso3": "QAT",
+        "plants": 6,
+        "capacity": 162900.0
+      },
+      {
+        "name": "Argentina",
+        "iso3": "ARG",
+        "plants": 5,
+        "capacity": 88900.0
+      },
+      {
+        "name": "Turkey",
+        "iso3": "TUR",
+        "plants": 5,
+        "capacity": 21200.0
+      },
+      {
+        "name": "Nigeria",
+        "iso3": "NGA",
+        "plants": 5,
+        "capacity": 16000.0
+      },
+      {
+        "name": "Bulgaria",
+        "iso3": "BGR",
+        "plants": 4,
+        "capacity": 12700.0
+      },
+      {
+        "name": "Bahrain",
+        "iso3": "BHR",
+        "plants": 3,
+        "capacity": 83100.0
+      },
+      {
+        "name": "Portugal",
+        "iso3": "PRT",
+        "plants": 3,
+        "capacity": 30850.0
+      },
+      {
+        "name": "Uruguay",
+        "iso3": "URY",
+        "plants": 3,
+        "capacity": 76200.0
+      },
+      {
+        "name": "Austria",
+        "iso3": "AUT",
+        "plants": 3,
+        "capacity": 135600.0
+      },
+      {
+        "name": "New Zealand",
+        "iso3": "NZL",
+        "plants": 3,
+        "capacity": 60000.0
+      },
+      {
+        "name": "Vietnam",
+        "iso3": "VNM",
+        "plants": 3,
+        "capacity": 9000.0
+      },
+      {
+        "name": "Russia",
+        "iso3": "RUS",
+        "plants": 3,
+        "capacity": 5300.0
+      },
+      {
+        "name": "Ghana",
+        "iso3": "GHA",
+        "plants": 2,
+        "capacity": 3300.0
+      },
+      {
+        "name": "Mozambique",
+        "iso3": "MOZ",
+        "plants": 2,
+        "capacity": 9000.0
+      },
+      {
+        "name": "Côte d'Ivoire",
+        "iso3": "CIV",
+        "plants": 2,
+        "capacity": 9400.0
+      },
+      {
+        "name": "Hungary",
+        "iso3": "HUN",
+        "plants": 1,
+        "capacity": 18100.0
+      },
+      {
+        "name": "Croatia",
+        "iso3": "HRV",
+        "plants": 1,
+        "capacity": 1300.0
+      },
+      {
+        "name": "Peru",
+        "iso3": "PER",
+        "plants": 1,
+        "capacity": 4600.0
+      },
+      {
+        "name": "Oman",
+        "iso3": "OMN",
+        "plants": 1,
+        "capacity": 2900.0
+      },
+      {
+        "name": "Ecuador",
+        "iso3": "ECU",
+        "plants": 1,
+        "capacity": 900.0
+      },
+      {
+        "name": "Serbia",
+        "iso3": "SRB",
+        "plants": 1,
+        "capacity": 2300.0
+      },
+      {
+        "name": "Angola",
+        "iso3": "AGO",
+        "plants": 1,
+        "capacity": 15200.0
+      },
+      {
+        "name": "Congo",
+        "iso3": "COG",
+        "plants": 1,
+        "capacity": 7800.0
+      },
+      {
+        "name": "Ethiopia",
+        "iso3": "ETH",
+        "plants": 1,
+        "capacity": 4400.0
+      },
+      {
+        "name": "Tanzania",
+        "iso3": "TZA",
+        "plants": 1,
+        "capacity": 15200.0
+      },
+      {
+        "name": "Uganda",
+        "iso3": "UGA",
+        "plants": 1,
+        "capacity": 2240.0
+      }
+    ]
+  },
+  "Cement": {
+    "unit": "Mt/yr",
+    "total_plants": 3172,
+    "total_capacity": 5164.98,
+    "n_countries": 165,
+    "countries": [
+      {
+        "name": "China",
+        "iso3": "CHN",
+        "plants": 1016,
+        "capacity": 1772.0
+      },
+      {
+        "name": "India",
+        "iso3": "IND",
+        "plants": 309,
+        "capacity": 714.18
+      },
+      {
+        "name": "United States",
+        "iso3": "USA",
+        "plants": 95,
+        "capacity": 102.9
+      },
+      {
+        "name": "Vietnam",
+        "iso3": "VNM",
+        "plants": 94,
+        "capacity": 150.04
+      },
+      {
+        "name": "Brazil",
+        "iso3": "BRA",
+        "plants": 85,
+        "capacity": 98.26
+      },
+      {
+        "name": "Iran",
+        "iso3": "IRN",
+        "plants": 74,
+        "capacity": 88.64
+      },
+      {
+        "name": "Türkiye",
+        "iso3": "TUR",
+        "plants": 74,
+        "capacity": 142.68
+      },
+      {
+        "name": "Nepal",
+        "iso3": "NPL",
+        "plants": 61,
+        "capacity": 28.79
+      },
+      {
+        "name": "Russia",
+        "iso3": "RUS",
+        "plants": 56,
+        "capacity": 87.42
+      },
+      {
+        "name": "Indonesia",
+        "iso3": "IDN",
+        "plants": 49,
+        "capacity": 134.58
+      },
+      {
+        "name": "Germany",
+        "iso3": "DEU",
+        "plants": 48,
+        "capacity": 36.01
+      },
+      {
+        "name": "Italy",
+        "iso3": "ITA",
+        "plants": 48,
+        "capacity": 22.11
+      },
+      {
+        "name": "Bangladesh",
+        "iso3": "BGD",
+        "plants": 43,
+        "capacity": 79.39
+      },
+      {
+        "name": "France",
+        "iso3": "FRA",
+        "plants": 41,
+        "capacity": 31.75
+      },
+      {
+        "name": "Spain",
+        "iso3": "ESP",
+        "plants": 40,
+        "capacity": 49.07
+      },
+      {
+        "name": "Mexico",
+        "iso3": "MEX",
+        "plants": 36,
+        "capacity": 56.62
+      },
+      {
+        "name": "South Korea",
+        "iso3": "KOR",
+        "plants": 34,
+        "capacity": 84.84
+      },
+      {
+        "name": "Pakistan",
+        "iso3": "PAK",
+        "plants": 31,
+        "capacity": 88.58
+      },
+      {
+        "name": "Japan",
+        "iso3": "JPN",
+        "plants": 30,
+        "capacity": 66.4
+      },
+      {
+        "name": "Egypt",
+        "iso3": "EGY",
+        "plants": 27,
+        "capacity": 93.86
+      },
+      {
+        "name": "Iraq",
+        "iso3": "IRQ",
+        "plants": 24,
+        "capacity": 38.51
+      },
+      {
+        "name": "Philippines",
+        "iso3": "PHL",
+        "plants": 24,
+        "capacity": 46.44
+      },
+      {
+        "name": "Australia",
+        "iso3": "AUS",
+        "plants": 22,
+        "capacity": 18.03
+      },
+      {
+        "name": "Malaysia",
+        "iso3": "MYS",
+        "plants": 21,
+        "capacity": 31.21
+      },
+      {
+        "name": "Morocco",
+        "iso3": "MAR",
+        "plants": 21,
+        "capacity": 27.65
+      },
+      {
+        "name": "Uzbekistan",
+        "iso3": "UZB",
+        "plants": 21,
+        "capacity": 28.84
+      },
+      {
+        "name": "Myanmar",
+        "iso3": "MMR",
+        "plants": 20,
+        "capacity": 17.6
+      },
+      {
+        "name": "Saudi Arabia",
+        "iso3": "SAU",
+        "plants": 20,
+        "capacity": 82.86
+      },
+      {
+        "name": "United Arab Emirates",
+        "iso3": "ARE",
+        "plants": 20,
+        "capacity": 43.64
+      },
+      {
+        "name": "Colombia",
+        "iso3": "COL",
+        "plants": 19,
+        "capacity": 17.88
+      },
+      {
+        "name": "South Africa",
+        "iso3": "ZAF",
+        "plants": 19,
+        "capacity": 20.51
+      },
+      {
+        "name": "Algeria",
+        "iso3": "DZA",
+        "plants": 18,
+        "capacity": 34.1
+      },
+      {
+        "name": "Canada",
+        "iso3": "CAN",
+        "plants": 17,
+        "capacity": 22.4
+      },
+      {
+        "name": "Thailand",
+        "iso3": "THA",
+        "plants": 17,
+        "capacity": 60.9
+      },
+      {
+        "name": "United Kingdom",
+        "iso3": "GBR",
+        "plants": 17,
+        "capacity": 13.86
+      },
+      {
+        "name": "Laos",
+        "iso3": "LAO",
+        "plants": 16,
+        "capacity": 14.85
+      },
+      {
+        "name": "Argentina",
+        "iso3": "ARG",
+        "plants": 15,
+        "capacity": 24.16
+      },
+      {
+        "name": "Kazakhstan",
+        "iso3": "KAZ",
+        "plants": 15,
+        "capacity": 17.12
+      },
+      {
+        "name": "North Korea",
+        "iso3": "PRK",
+        "plants": 15,
+        "capacity": 9.7
+      },
+      {
+        "name": "Chile",
+        "iso3": "CHL",
+        "plants": 14,
+        "capacity": 8.68
+      },
+      {
+        "name": "Nigeria",
+        "iso3": "NGA",
+        "plants": 12,
+        "capacity": 74.35
+      },
+      {
+        "name": "Poland",
+        "iso3": "POL",
+        "plants": 12,
+        "capacity": 20.98
+      },
+      {
+        "name": "Kenya",
+        "iso3": "KEN",
+        "plants": 11,
+        "capacity": 11.31
+      },
+      {
+        "name": "Venezuela",
+        "iso3": "VEN",
+        "plants": 11,
+        "capacity": 12.96
+      },
+      {
+        "name": "Ukraine",
+        "iso3": "UKR",
+        "plants": 10,
+        "capacity": 15.04
+      },
+      {
+        "name": "Austria",
+        "iso3": "AUT",
+        "plants": 9,
+        "capacity": 5.92
+      },
+      {
+        "name": "Belgium",
+        "iso3": "BEL",
+        "plants": 9,
+        "capacity": 10.75
+      },
+      {
+        "name": "Bolivia",
+        "iso3": "BOL",
+        "plants": 9,
+        "capacity": 8.72
+      },
+      {
+        "name": "Ethiopia",
+        "iso3": "ETH",
+        "plants": 9,
+        "capacity": 20.07
+      },
+      {
+        "name": "Mozambique",
+        "iso3": "MOZ",
+        "plants": 9,
+        "capacity": 6.03
+      },
+      {
+        "name": "Romania",
+        "iso3": "ROU",
+        "plants": 9,
+        "capacity": 16.42
+      },
+      {
+        "name": "Tunisia",
+        "iso3": "TUN",
+        "plants": 9,
+        "capacity": 13.16
+      },
+      {
+        "name": "Cameroon",
+        "iso3": "CMR",
+        "plants": 8,
+        "capacity": 9.4
+      },
+      {
+        "name": "Ghana",
+        "iso3": "GHA",
+        "plants": 8,
+        "capacity": 10.7
+      },
+      {
+        "name": "Mongolia",
+        "iso3": "MNG",
+        "plants": 8,
+        "capacity": 5.1
+      },
+      {
+        "name": "Peru",
+        "iso3": "PER",
+        "plants": 8,
+        "capacity": 17.44
+      },
+      {
+        "name": "Burkina Faso",
+        "iso3": "BFA",
+        "plants": 7,
+        "capacity": 8.23
+      },
+      {
+        "name": "Côte d'Ivoire",
+        "iso3": "CIV",
+        "plants": 7,
+        "capacity": 8.5
+      },
+      {
+        "name": "Greece",
+        "iso3": "GRC",
+        "plants": 7,
+        "capacity": 14.53
+      },
+      {
+        "name": "Portugal",
+        "iso3": "PRT",
+        "plants": 7,
+        "capacity": 12.83
+      },
+      {
+        "name": "Tanzania",
+        "iso3": "TZA",
+        "plants": 7,
+        "capacity": 8.3
+      },
+      {
+        "name": "Zambia",
+        "iso3": "ZMB",
+        "plants": 7,
+        "capacity": 7.79
+      },
+      {
+        "name": "Czech Republic",
+        "iso3": "CZE",
+        "plants": 6,
+        "capacity": 4.9
+      },
+      {
+        "name": "Dominican Republic",
+        "iso3": "DOM",
+        "plants": 6,
+        "capacity": 10.44
+      },
+      {
+        "name": "Democratic Republic of the Congo",
+        "iso3": "COD",
+        "plants": 6,
+        "capacity": 4.94
+      },
+      {
+        "name": "Georgia",
+        "iso3": "GEO",
+        "plants": 6,
+        "capacity": 2.5
+      },
+      {
+        "name": "Ireland",
+        "iso3": "IRL",
+        "plants": 6,
+        "capacity": 6.3
+      },
+      {
+        "name": "Jordan",
+        "iso3": "JOR",
+        "plants": 6,
+        "capacity": 9.34
+      },
+      {
+        "name": "Kyrgyzstan",
+        "iso3": "KGZ",
+        "plants": 6,
+        "capacity": 6.16
+      },
+      {
+        "name": "Libya",
+        "iso3": "LBY",
+        "plants": 6,
+        "capacity": 6.93
+      },
+      {
+        "name": "Sudan",
+        "iso3": "SDN",
+        "plants": 6,
+        "capacity": 9.8
+      },
+      {
+        "name": "Switzerland",
+        "iso3": "CHE",
+        "plants": 6,
+        "capacity": 4.4
+      },
+      {
+        "name": "Yemen",
+        "iso3": "YEM",
+        "plants": 6,
+        "capacity": 7.65
+      },
+      {
+        "name": "Zimbabwe",
+        "iso3": "ZWE",
+        "plants": 6,
+        "capacity": 3.24
+      },
+      {
+        "name": "Angola",
+        "iso3": "AGO",
+        "plants": 5,
+        "capacity": 9.15
+      },
+      {
+        "name": "Azerbaijan",
+        "iso3": "AZE",
+        "plants": 5,
+        "capacity": 5.46
+      },
+      {
+        "name": "Cambodia",
+        "iso3": "KHM",
+        "plants": 5,
+        "capacity": 8.2
+      },
+      {
+        "name": "Croatia",
+        "iso3": "HRV",
+        "plants": 5,
+        "capacity": 4.3
+      },
+      {
+        "name": "Ecuador",
+        "iso3": "ECU",
+        "plants": 5,
+        "capacity": 8.4
+      },
+      {
+        "name": "Guatemala",
+        "iso3": "GTM",
+        "plants": 5,
+        "capacity": 6.18
+      },
+      {
+        "name": "Oman",
+        "iso3": "OMN",
+        "plants": 5,
+        "capacity": 8.05
+      },
+      {
+        "name": "Congo",
+        "iso3": "COG",
+        "plants": 5,
+        "capacity": 3.3
+      },
+      {
+        "name": "Tajikistan",
+        "iso3": "TJK",
+        "plants": 5,
+        "capacity": 5.28
+      },
+      {
+        "name": "Togo",
+        "iso3": "TGO",
+        "plants": 5,
+        "capacity": 3.1
+      },
+      {
+        "name": "Uganda",
+        "iso3": "UGA",
+        "plants": 5,
+        "capacity": 5.5
+      },
+      {
+        "name": "Afghanistan",
+        "iso3": "AFG",
+        "plants": 4,
+        "capacity": 0.66
+      },
+      {
+        "name": "Albania",
+        "iso3": "ALB",
+        "plants": 4,
+        "capacity": 3.72
+      },
+      {
+        "name": "Benin",
+        "iso3": "BEN",
+        "plants": 4,
+        "capacity": 3.6
+      },
+      {
+        "name": "Bhutan",
+        "iso3": "BTN",
+        "plants": 4,
+        "capacity": 2.36
+      },
+      {
+        "name": "Bulgaria",
+        "iso3": "BGR",
+        "plants": 4,
+        "capacity": 5.2
+      },
+      {
+        "name": "Costa Rica",
+        "iso3": "CRI",
+        "plants": 4,
+        "capacity": 3.2
+      },
+      {
+        "name": "Cuba",
+        "iso3": "CUB",
+        "plants": 4,
+        "capacity": 3.05
+      },
+      {
+        "name": "El Salvador",
+        "iso3": "SLV",
+        "plants": 4,
+        "capacity": 4.0
+      },
+      {
+        "name": "Guinea",
+        "iso3": "GIN",
+        "plants": 4,
+        "capacity": 2.7
+      },
+      {
+        "name": "Hungary",
+        "iso3": "HUN",
+        "plants": 4,
+        "capacity": 5.02
+      },
+      {
+        "name": "Kuwait",
+        "iso3": "KWT",
+        "plants": 4,
+        "capacity": 11.5
+      },
+      {
+        "name": "Malawi",
+        "iso3": "MWI",
+        "plants": 4,
+        "capacity": 2.4
+      },
+      {
+        "name": "Mauritania",
+        "iso3": "MRT",
+        "plants": 4,
+        "capacity": 1.95
+      },
+      {
+        "name": "Paraguay",
+        "iso3": "PRY",
+        "plants": 4,
+        "capacity": 3.54
+      },
+      {
+        "name": "Qatar",
+        "iso3": "QAT",
+        "plants": 4,
+        "capacity": 12.02
+      },
+      {
+        "name": "Senegal",
+        "iso3": "SEN",
+        "plants": 4,
+        "capacity": 8.0
+      },
+      {
+        "name": "Slovakia",
+        "iso3": "SVK",
+        "plants": 4,
+        "capacity": 4.03
+      },
+      {
+        "name": "Sri Lanka",
+        "iso3": "LKA",
+        "plants": 4,
+        "capacity": 9.5
+      },
+      {
+        "name": "Taiwan",
+        "iso3": "TWN",
+        "plants": 4,
+        "capacity": 12.3
+      },
+      {
+        "name": "Turkmenistan",
+        "iso3": "TKM",
+        "plants": 4,
+        "capacity": 5.69
+      },
+      {
+        "name": "Belarus",
+        "iso3": "BLR",
+        "plants": 3,
+        "capacity": 5.2
+      },
+      {
+        "name": "Finland",
+        "iso3": "FIN",
+        "plants": 3,
+        "capacity": 2.55
+      },
+      {
+        "name": "Honduras",
+        "iso3": "HND",
+        "plants": 3,
+        "capacity": 3.6
+      },
+      {
+        "name": "Lebanon",
+        "iso3": "LBN",
+        "plants": 3,
+        "capacity": 7.15
+      },
+      {
+        "name": "Mali",
+        "iso3": "MLI",
+        "plants": 3,
+        "capacity": 2.3
+      },
+      {
+        "name": "Netherlands",
+        "iso3": "NLD",
+        "plants": 3,
+        "capacity": 2.65
+      },
+      {
+        "name": "Nicaragua",
+        "iso3": "NIC",
+        "plants": 3,
+        "capacity": 0.99
+      },
+      {
+        "name": "Panama",
+        "iso3": "PAN",
+        "plants": 3,
+        "capacity": 3.15
+      },
+      {
+        "name": "Rwanda",
+        "iso3": "RWA",
+        "plants": 3,
+        "capacity": 2.2
+      },
+      {
+        "name": "Serbia",
+        "iso3": "SRB",
+        "plants": 3,
+        "capacity": 3.1
+      },
+      {
+        "name": "Sweden",
+        "iso3": "SWE",
+        "plants": 3,
+        "capacity": 3.45
+      },
+      {
+        "name": "Uruguay",
+        "iso3": "URY",
+        "plants": 3,
+        "capacity": 1.13
+      },
+      {
+        "name": "Western Sahara",
+        "iso3": "ESH",
+        "plants": 3,
+        "capacity": 1.2
+      },
+      {
+        "name": "Bahrain",
+        "iso3": "BHR",
+        "plants": 2,
+        "capacity": 1.8
+      },
+      {
+        "name": "Bosnia and Herzegovina",
+        "iso3": "BIH",
+        "plants": 2,
+        "capacity": 1.47
+      },
+      {
+        "name": "Botswana",
+        "iso3": "BWA",
+        "plants": 2,
+        "capacity": 1.3
+      },
+      {
+        "name": "Chad",
+        "iso3": "TCD",
+        "plants": 2,
+        "capacity": 0.71
+      },
+      {
+        "name": "Cyprus",
+        "iso3": "CYP",
+        "plants": 2,
+        "capacity": 2.45
+      },
+      {
+        "name": "Djibouti",
+        "iso3": "DJI",
+        "plants": 2,
+        "capacity": 0.46
+      },
+      {
+        "name": "Eritrea",
+        "iso3": "ERI",
+        "plants": 2,
+        "capacity": 0.39
+      },
+      {
+        "name": "Fiji",
+        "iso3": "FJI",
+        "plants": 2,
+        "capacity": 0.1
+      },
+      {
+        "name": "Gabon",
+        "iso3": "GAB",
+        "plants": 2,
+        "capacity": 1.54
+      },
+      {
+        "name": "Israel",
+        "iso3": "ISR",
+        "plants": 2,
+        "capacity": 6.0
+      },
+      {
+        "name": "Luxembourg",
+        "iso3": "LUX",
+        "plants": 2,
+        "capacity": 1.45
+      },
+      {
+        "name": "Moldova",
+        "iso3": "MDA",
+        "plants": 2,
+        "capacity": 1.5
+      },
+      {
+        "name": "Namibia",
+        "iso3": "NAM",
+        "plants": 2,
+        "capacity": 2.2
+      },
+      {
+        "name": "New Zealand",
+        "iso3": "NZL",
+        "plants": 2,
+        "capacity": 1.0
+      },
+      {
+        "name": "Niger",
+        "iso3": "NER",
+        "plants": 2,
+        "capacity": 1.65
+      },
+      {
+        "name": "Norway",
+        "iso3": "NOR",
+        "plants": 2,
+        "capacity": 1.7
+      },
+      {
+        "name": "Puerto Rico",
+        "iso3": "PRI",
+        "plants": 2,
+        "capacity": 2.0
+      },
+      {
+        "name": "Sierra Leone",
+        "iso3": "SLE",
+        "plants": 2,
+        "capacity": 1.2
+      },
+      {
+        "name": "Slovenia",
+        "iso3": "SVN",
+        "plants": 2,
+        "capacity": 1.8
+      },
+      {
+        "name": "Syria",
+        "iso3": "SYR",
+        "plants": 2,
+        "capacity": 3.2
+      },
+      {
+        "name": "Armenia",
+        "iso3": "ARM",
+        "plants": 1,
+        "capacity": 1.2
+      },
+      {
+        "name": "Barbados",
+        "iso3": "BRB",
+        "plants": 1,
+        "capacity": 0.36
+      },
+      {
+        "name": "Brunei",
+        "iso3": "BRN",
+        "plants": 1,
+        "capacity": 0.5
+      },
+      {
+        "name": "Burundi",
+        "iso3": "BDI",
+        "plants": 1,
+        "capacity": 0.33
+      },
+      {
+        "name": "Denmark",
+        "iso3": "DNK",
+        "plants": 1,
+        "capacity": 2.36
+      },
+      {
+        "name": "Estonia",
+        "iso3": "EST",
+        "plants": 1,
+        "capacity": 0.8
+      },
+      {
+        "name": "Eswatini",
+        "iso3": "SWZ",
+        "plants": 1,
+        "capacity": 0.0
+      },
+      {
+        "name": "French Guiana",
+        "iso3": "GUF",
+        "plants": 1,
+        "capacity": 0.16
+      },
+      {
+        "name": "Guadeloupe",
+        "iso3": "GLP",
+        "plants": 1,
+        "capacity": 0.38
+      },
+      {
+        "name": "Guinea-Bissau",
+        "iso3": "GNB",
+        "plants": 1,
+        "capacity": 0.3
+      },
+      {
+        "name": "Hong Kong",
+        "iso3": "HKG",
+        "plants": 1,
+        "capacity": 2.5
+      },
+      {
+        "name": "Jamaica",
+        "iso3": "JAM",
+        "plants": 1,
+        "capacity": 1.8
+      },
+      {
+        "name": "Kosovo",
+        "iso3": "XKX",
+        "plants": 1,
+        "capacity": 0.69
+      },
+      {
+        "name": "Latvia",
+        "iso3": "LVA",
+        "plants": 1,
+        "capacity": 1.6
+      },
+      {
+        "name": "Lesotho",
+        "iso3": "LSO",
+        "plants": 1,
+        "capacity": 0.2
+      },
+      {
+        "name": "Liberia",
+        "iso3": "LBR",
+        "plants": 1,
+        "capacity": 0.5
+      },
+      {
+        "name": "Lithuania",
+        "iso3": "LTU",
+        "plants": 1,
+        "capacity": 1.0
+      },
+      {
+        "name": "Macao",
+        "iso3": "MAC",
+        "plants": 1,
+        "capacity": 0.6
+      },
+      {
+        "name": "Madagascar",
+        "iso3": "MDG",
+        "plants": 1,
+        "capacity": 0.2
+      },
+      {
+        "name": "Martinique",
+        "iso3": "MTQ",
+        "plants": 1,
+        "capacity": 0.38
+      },
+      {
+        "name": "New Caledonia",
+        "iso3": "NCL",
+        "plants": 1,
+        "capacity": 0.18
+      },
+      {
+        "name": "North Macedonia",
+        "iso3": "MKD",
+        "plants": 1,
+        "capacity": 0.9
+      },
+      {
+        "name": "Papua New Guinea",
+        "iso3": "PNG",
+        "plants": 1,
+        "capacity": 0.2
+      },
+      {
+        "name": "Réunion",
+        "iso3": "REU",
+        "plants": 1,
+        "capacity": 0.5
+      },
+      {
+        "name": "Samoa",
+        "iso3": "WSM",
+        "plants": 1,
+        "capacity": 0.0
+      },
+      {
+        "name": "Suriname",
+        "iso3": "SUR",
+        "plants": 1,
+        "capacity": 0.2
+      },
+      {
+        "name": "Trinidad and Tobago",
+        "iso3": "TTO",
+        "plants": 1,
+        "capacity": 1.0
+      }
+    ]
+  }
+}

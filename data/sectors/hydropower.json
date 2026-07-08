@@ -1,0 +1,91 @@
+{
+  "id": "hydropower",
+  "name": "Hydropower",
+  "metricLabels": {
+    "plants": "plants",
+    "capacity": "MW"
+  },
+  "lifecycle": {
+    "buckets": [
+      {
+        "id": "upcoming",
+        "label": "Upcoming",
+        "color": "#CC0000"
+      },
+      {
+        "id": "new",
+        "label": "New (<25 yrs)",
+        "color": "#2E2E38",
+        "threshold": "<25 yrs"
+      },
+      {
+        "id": "ageing",
+        "label": "Ageing (>25 yrs)",
+        "color": "#6B7280",
+        "threshold": ">25 yrs"
+      }
+    ],
+    "thresholdYears": 25,
+    "refurbCycleYears": 25,
+    "usefulLifeYears": 50
+  },
+  "regions": {
+    "APAC": {
+      "plants": {
+        "upcoming": 1042,
+        "new": 1164,
+        "ageing": 919
+      },
+      "capacity": {
+        "upcoming": 917558,
+        "new": 415446,
+        "ageing": 204831
+      }
+    },
+    "EMEA": {
+      "plants": {
+        "upcoming": 230,
+        "new": 163,
+        "ageing": 1312
+      },
+      "capacity": {
+        "upcoming": 100054,
+        "new": 50595,
+        "ageing": 231821
+      }
+    },
+    "Americas": {
+      "plants": {
+        "upcoming": 205,
+        "new": 241,
+        "ageing": 825
+      },
+      "capacity": {
+        "upcoming": 96852,
+        "new": 66888,
+        "ageing": 296549
+      }
+    }
+  },
+  "totals": {
+    "plants": 6101,
+    "capacity": 2380594
+  },
+  "deepDive": {
+    "averageAge": 44.6
+  },
+  "_audit": {
+    "computed_plants": 6101,
+    "excel_total_plants": 6101,
+    "plant_diff": 0,
+    "computed_capacity": 2380594,
+    "excel_total_capacity": 2380594,
+    "capacity_diff_pct": 0.0,
+    "status": "PASS",
+    "diagnostics": {
+      "excluded_rows": 671,
+      "orphan_countries": [],
+      "blank_age_operating_rows": 0
+    }
+  }
+}

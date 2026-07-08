@@ -1,0 +1,91 @@
+{
+  "id": "solar",
+  "name": "Solar",
+  "metricLabels": {
+    "plants": "plants",
+    "capacity": "MW"
+  },
+  "lifecycle": {
+    "buckets": [
+      {
+        "id": "upcoming",
+        "label": "Upcoming",
+        "color": "#CC0000"
+      },
+      {
+        "id": "new",
+        "label": "New (<10 yrs)",
+        "color": "#2E2E38",
+        "threshold": "<10 yrs"
+      },
+      {
+        "id": "ageing",
+        "label": "Ageing (>10 yrs)",
+        "color": "#6B7280",
+        "threshold": ">10 yrs"
+      }
+    ],
+    "thresholdYears": 10,
+    "refurbCycleYears": 10,
+    "usefulLifeYears": 25
+  },
+  "regions": {
+    "APAC": {
+      "plants": {
+        "upcoming": 6271,
+        "new": 25560,
+        "ageing": 9086
+      },
+      "capacity": {
+        "upcoming": 1419452,
+        "new": 728506,
+        "ageing": 90234
+      }
+    },
+    "EMEA": {
+      "plants": {
+        "upcoming": 7366,
+        "new": 22394,
+        "ageing": 5346
+      },
+      "capacity": {
+        "upcoming": 583151,
+        "new": 136014,
+        "ageing": 30634
+      }
+    },
+    "Americas": {
+      "plants": {
+        "upcoming": 5014,
+        "new": 10449,
+        "ageing": 2284
+      },
+      "capacity": {
+        "upcoming": 395609,
+        "new": 191821,
+        "ageing": 26427
+      }
+    }
+  },
+  "totals": {
+    "plants": 93770,
+    "capacity": 3601848
+  },
+  "deepDive": {
+    "averageAge": 6.6
+  },
+  "_audit": {
+    "computed_plants": 93770,
+    "excel_total_plants": 93770,
+    "plant_diff": 0,
+    "computed_capacity": 3601848,
+    "excel_total_capacity": 3601848,
+    "capacity_diff_pct": 0.0,
+    "status": "PASS",
+    "diagnostics": {
+      "excluded_rows": 10170,
+      "orphan_countries": [],
+      "blank_age_operating_rows": 0
+    }
+  }
+}

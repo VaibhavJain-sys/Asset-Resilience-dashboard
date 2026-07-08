@@ -1,0 +1,91 @@
+{
+  "id": "og_plants",
+  "name": "Oil & Gas Plants",
+  "metricLabels": {
+    "plants": "plants",
+    "capacity": "MW"
+  },
+  "lifecycle": {
+    "buckets": [
+      {
+        "id": "upcoming",
+        "label": "Upcoming",
+        "color": "#CC0000"
+      },
+      {
+        "id": "new",
+        "label": "New (<30 yrs)",
+        "color": "#2E2E38",
+        "threshold": "<30 yrs"
+      },
+      {
+        "id": "ageing",
+        "label": "Ageing (>30 yrs)",
+        "color": "#6B7280",
+        "threshold": ">30 yrs"
+      }
+    ],
+    "thresholdYears": 30,
+    "refurbCycleYears": 30,
+    "usefulLifeYears": 50
+  },
+  "regions": {
+    "APAC": {
+      "plants": {
+        "upcoming": 1109,
+        "new": 2828,
+        "ageing": 738
+      },
+      "capacity": {
+        "upcoming": 550311,
+        "new": 803998,
+        "ageing": 151623
+      }
+    },
+    "EMEA": {
+      "plants": {
+        "upcoming": 527,
+        "new": 1563,
+        "ageing": 1036
+      },
+      "capacity": {
+        "upcoming": 157234,
+        "new": 352211,
+        "ageing": 133769
+      }
+    },
+    "Americas": {
+      "plants": {
+        "upcoming": 697,
+        "new": 2352,
+        "ageing": 908
+      },
+      "capacity": {
+        "upcoming": 339514,
+        "new": 584225,
+        "ageing": 147784
+      }
+    }
+  },
+  "totals": {
+    "plants": 11758,
+    "capacity": 3220668
+  },
+  "deepDive": {
+    "averageAge": 23.7
+  },
+  "_audit": {
+    "computed_plants": 11758,
+    "excel_total_plants": 11758,
+    "plant_diff": 0,
+    "computed_capacity": 3220668,
+    "excel_total_capacity": 3220668,
+    "capacity_diff_pct": 0.0,
+    "status": "PASS",
+    "diagnostics": {
+      "excluded_rows": 1877,
+      "orphan_countries": [],
+      "blank_age_operating_rows": 0
+    }
+  }
+}

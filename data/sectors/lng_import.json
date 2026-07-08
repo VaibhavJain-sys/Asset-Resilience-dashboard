@@ -1,0 +1,91 @@
+{
+  "id": "lng_import",
+  "name": "LNG Import",
+  "metricLabels": {
+    "plants": "plants",
+    "capacity": "mtpa"
+  },
+  "lifecycle": {
+    "buckets": [
+      {
+        "id": "upcoming",
+        "label": "Upcoming",
+        "color": "#CC0000"
+      },
+      {
+        "id": "new",
+        "label": "New (<30 yrs)",
+        "color": "#2E2E38",
+        "threshold": "<30 yrs"
+      },
+      {
+        "id": "ageing",
+        "label": "Ageing (>30 yrs)",
+        "color": "#6B7280",
+        "threshold": ">30 yrs"
+      }
+    ],
+    "thresholdYears": 30,
+    "refurbCycleYears": 30,
+    "usefulLifeYears": 40
+  },
+  "regions": {
+    "APAC": {
+      "plants": {
+        "upcoming": 124,
+        "new": 125,
+        "ageing": 24
+      },
+      "capacity": {
+        "upcoming": 418,
+        "new": 454,
+        "ageing": 261
+      }
+    },
+    "EMEA": {
+      "plants": {
+        "upcoming": 60,
+        "new": 61,
+        "ageing": 8
+      },
+      "capacity": {
+        "upcoming": 192,
+        "new": 259,
+        "ageing": 50
+      }
+    },
+    "Americas": {
+      "plants": {
+        "upcoming": 28,
+        "new": 27,
+        "ageing": 2
+      },
+      "capacity": {
+        "upcoming": 51,
+        "new": 153,
+        "ageing": 13
+      }
+    }
+  },
+  "totals": {
+    "plants": 459,
+    "capacity": 1851
+  },
+  "deepDive": {
+    "averageAge": 14.4
+  },
+  "_audit": {
+    "computed_plants": 459,
+    "excel_total_plants": 459,
+    "plant_diff": 0,
+    "computed_capacity": 1851,
+    "excel_total_capacity": 1851,
+    "capacity_diff_pct": -0.0,
+    "status": "PASS",
+    "diagnostics": {
+      "excluded_rows": 747,
+      "orphan_countries": [],
+      "blank_age_operating_rows": 0
+    }
+  }
+}

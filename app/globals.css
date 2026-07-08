@@ -1,0 +1,84 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* Bain Dashboard tokens */
+  --bg-page: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #FAFAFA;
+  --bg-elevated: #F9FAFB;
+  --border: #E5E7EB;
+  --border-faint: #F3F4F6;
+  --text-primary: #1F2937;
+  --text-pure: #111827;
+  --text-muted: #6B7280;
+  --text-dim: #9CA3AF;
+  --accent-red: #CC0000;
+  --accent-red-dim: #8B0000;
+
+  /* Lifecycle palette */
+  --lc-upcoming: #CC0000;
+  --lc-new: #2E2E38;
+  --lc-mid: #6B7280;
+  --lc-ageing: #D1D5DB;
+
+  /* Region palette */
+  --rg-americas: #9DC3E6;
+  --rg-apac: #1F4E79;
+  --rg-emea: #5B9BD5;
+
+  /* Archetype */
+  --arch-upcoming: #CC0000;
+  --arch-newmature: #2E2E38;
+  --arch-ageing: #6B7280;
+
+  /* Archetype card top-borders */
+  --arch-card-1: #CC0000;
+  --arch-card-2: #2E2E38;
+  --arch-card-3: #6B7280;
+  --arch-card-4: #A9D18E;
+
+  /* Yellow palette */
+  --bain-yellow-dark: #BF8F00;
+  --bain-yellow-mid: #E8C547;
+  --bain-yellow-light: #F2DC8C;
+  --bain-yellow-pale: #FBEFC0;
+
+  /* shadcn compatibility */
+  --background: #FFFFFF;
+  --foreground: #111827;
+  --card: #FFFFFF;
+  --card-foreground: #111827;
+  --border-shadcn: #E5E7EB;
+  --radius: 0px;
+}
+
+@theme inline {
+  --font-sans: "Helvetica Neue", Arial, sans-serif;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-border: var(--border);
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  html {
+    background: #FFFFFF;
+  }
+  body {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 13px;
+    background: #FFFFFF;
+    color: #1F2937;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}

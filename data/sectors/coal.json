@@ -1,0 +1,91 @@
+{
+  "id": "coal",
+  "name": "Coal",
+  "metricLabels": {
+    "plants": "plants",
+    "capacity": "MW"
+  },
+  "lifecycle": {
+    "buckets": [
+      {
+        "id": "upcoming",
+        "label": "Upcoming",
+        "color": "#CC0000"
+      },
+      {
+        "id": "new",
+        "label": "New (<30 yrs)",
+        "color": "#2E2E38",
+        "threshold": "<30 yrs"
+      },
+      {
+        "id": "ageing",
+        "label": "Ageing (>30 yrs)",
+        "color": "#6B7280",
+        "threshold": ">30 yrs"
+      }
+    ],
+    "thresholdYears": 30,
+    "refurbCycleYears": 30,
+    "usefulLifeYears": 49
+  },
+  "regions": {
+    "APAC": {
+      "plants": {
+        "upcoming": 718,
+        "new": 4491,
+        "ageing": 747
+      },
+      "capacity": {
+        "upcoming": 459096,
+        "new": 1636149,
+        "ageing": 173330
+      }
+    },
+    "EMEA": {
+      "plants": {
+        "upcoming": 50,
+        "new": 171,
+        "ageing": 634
+      },
+      "capacity": {
+        "upcoming": 14917,
+        "new": 57862,
+        "ageing": 126046
+      }
+    },
+    "Americas": {
+      "plants": {
+        "upcoming": 3,
+        "new": 84,
+        "ageing": 382
+      },
+      "capacity": {
+        "upcoming": 1520,
+        "new": 33047,
+        "ageing": 172535
+      }
+    }
+  },
+  "totals": {
+    "plants": 7280,
+    "capacity": 2674503
+  },
+  "deepDive": {
+    "averageAge": 22.7
+  },
+  "_audit": {
+    "computed_plants": 7280,
+    "excel_total_plants": 7280,
+    "plant_diff": 0,
+    "computed_capacity": 2674503,
+    "excel_total_capacity": 2674503,
+    "capacity_diff_pct": 0.0,
+    "status": "PASS",
+    "diagnostics": {
+      "excluded_rows": 7229,
+      "orphan_countries": [],
+      "blank_age_operating_rows": 0
+    }
+  }
+}
